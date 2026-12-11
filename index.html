@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#102a32">
-  <title>小田原｜時代別の居住・生業エリア地図</title>
+  <title>小田原｜時代別の居住・生業地図</title>
   <link rel="stylesheet" href="vendor/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
-  <script defer src="zones.js?v=1"></script>
-  <script defer src="app.js?v=6"></script>
+  <script defer src="model.js?v=1"></script>
+  <script defer src="app.js?v=7"></script>
 </head>
 <body>
   <header>
     <div class="eyebrow">ODAWARA · HISTORICAL ATLAS</div>
     <h1>小田原の時代別・居住と生業</h1>
-    <p>時代を選ぶと、史料に基づく地区の概略範囲が色で変わります。</p>
+    <p>史料にある地区と、地域史から考えた予想分布を切り替えられます。</p>
   </header>
   <main>
     <nav id="periods" aria-label="時代を選択">
@@ -25,39 +25,44 @@
       <button type="button" data-period="taisho" aria-pressed="false">大正 <small>1912–1926</small></button>
       <button type="button" data-period="showa" aria-pressed="false">昭和初期 <small>1926–1945</small></button>
     </nav>
+    <nav id="modes" aria-label="表示モードを選択">
+      <button type="button" data-mode="evidence" aria-pressed="true">史料に基づく表示</button>
+      <button type="button" data-mode="forecast" aria-pressed="false">時代別の予想居住分布</button>
+    </nav>
     <div class="toolbar">
-      <label for="basemap">背景地図</label>
+      <label for="basemap">背景</label>
       <select id="basemap" aria-label="背景地図">
         <option value="photo" selected>国土地理院・航空写真</option>
         <option value="std">国土地理院・標準地図</option>
       </select>
       <button type="button" id="reset">小田原全域</button>
-      <label class="boundary-toggle"><input id="zones" type="checkbox" checked> 時代別エリア</label>
       <label for="opacity">色の濃さ <input id="opacity" type="range" min="30" max="75" value="56"></label>
-      <label class="boundary-toggle"><input id="towns" type="checkbox"> 現在の町丁境界</label>
     </div>
     <p id="status" role="status">地図を読み込んでいます…</p>
     <div class="map-wrap">
-      <div id="map" role="application" aria-label="小田原の時代別エリア地図。ドラッグで移動、ピンチで拡大縮小。色付きの面をタップして史料を表示"></div>
+      <div id="map" role="application" aria-label="小田原の時代別地図。ドラッグで移動、ピンチで拡大縮小。地区をタップすると根拠と限界を表示"></div>
       <div class="map-key" aria-label="色分けの凡例">
-        <strong>居住・生業の参考エリア</strong>
-        <span><i style="--c:#9754ae"></i>城地・藩政施設</span>
-        <span><i style="--c:#3b72c7"></i>武家地</span>
-        <span><i style="--c:#c36a91"></i>近代別邸</span>
-        <span><i style="--c:#e8934d"></i>町場・商業</span>
-        <span><i style="--c:#6ca16f"></i>農村・農業</span>
-        <span><i style="--c:#3aabc0"></i>漁業・水産業</span>
-        <small>太い輪郭＝概略の復元線<br>無色＝未調査・未収録</small>
+        <strong id="map-key-title">史料で言及された地区</strong>
+        <span><i style="--c:#9657ba"></i>城地・藩政施設</span>
+        <span><i style="--c:#416fc4"></i>武家地の記録</span>
+        <span><i style="--c:#ca76a0"></i>近代別邸の事例</span>
+        <span><i style="--c:#eb9851"></i>町場・商業</span>
+        <span><i style="--c:#76a973"></i>農村・農業</span>
+        <span><i style="--c:#42a9bb"></i>漁業・水産業</span>
+        <span><i style="--c:#8b9ca3"></i>複合・判定困難</span>
+        <span><i style="--c:#69757b"></i>未調査・未収録</span>
+        <small id="map-key-note">灰色＝未調査・未収録</small>
       </div>
-      <div class="map-caution">概略図｜敷地・世帯の判定には使えません</div>
+      <div id="map-caution" class="map-caution">史料｜輪郭は2020年の現代境界・歴史的境界ではありません</div>
     </div>
     <section class="key" aria-label="地図の読み方">
       <h2>地図の読み方</h2>
-      <p><span class="area-symbol"></span> 色付きの面＝地域史を手がかりにした時代別の概略エリア。太い輪郭の座標は史料から測量・確定した境界ではありません。</p>
-      <p><span class="symbol confirmed">■</span> 史料で存在・年代を確認した個別事例（地点は概略）　<span class="symbol inferred">▧</span> 地域史に基づく参考地点（位置は推定）</p>
-      <p class="warning">同じ地区にも異なる身分・生業の人が暮らしていました。着色はその地区の全戸や多数派の階層を意味しません。色のない地域は未調査・未収録です。「現在の町丁境界」を表示すると出る細線は2020年の境界です。</p>
+      <p>色と白い輪郭は、現代の町丁・字の区域を使っています。江戸・明治・大正・昭和初期の敷地境界を復元したものではありません。市域は灰色も含めて塗ります。</p>
+      <p>「史料」はその地区に記録がある種別だけ着色。「予想」は旧街道・村落・沿岸集落などの地域史を手がかりに、市全域の可能性を表示します。複合や判定困難も明示します。</p>
+      <p><span class="symbol confirmed">■</span> 事例を確認した概略地点　<span class="symbol inferred">▧</span> 位置を推定した参考地点。地区をタップすると根拠と確からしさが出ます。</p>
+      <p class="warning">地区内には異なる身分・職業の人が混在します。着色は全戸や多数派の階層を意味しません。個々の住民や土地を判定する用途には使えません。</p>
     </section>
-    <section id="detail" aria-live="polite"><h2>色付きの面や四角をタップ</h2><p>この時代の根拠史料と境界の精度を表示します。</p></section>
+    <section id="detail" aria-live="polite"><h2>地区または四角をタップ</h2><p>この時代の根拠・予想理由・境界の精度を表示します。</p></section>
     <section class="records">
       <h2>この時代の個別事例 <span id="count"></span></h2>
       <label for="search">地名・建物・職業から探す</label>
@@ -67,12 +72,13 @@
   </main>
   <footer>
     <details><summary>調査方法・限界・出典</summary>
-      <p>各色の面は、小田原市の歴史的風致資料・町名解説・文化財解説に記載された地域と生業を、現在の地理座標上に手作業で概略化した調査用試案です。ポリゴンの頂点は文久図や近代地籍図を幾何補正して得たものではなく、敷地・職業・身分の境界を示しません。別邸の色は個別施設周辺の参考範囲であり、地区の住民階層を示しません。期間内で変化した地域も単一面に簡略化しています。各面をタップするとその面の根拠と留保を確認できます。</p>
-      <p>城下の史料には武家地、町人地などの区割りが記されていますが、当時の区画線を現代の座標に照合する作業は未完了です。農家の資産階層、武士の石高別分布、各時代の全域の世帯別分布は未判定です。航空写真は現在の画像で、各時代の写真ではありません。</p>
-      <p>参考用の町丁・字の細線は2020年国勢調査境界です。取得できない場合は <button type="button" id="retry-towns">境界データを再読込</button>。<label for="town-file"><a href="https://geoshape.ex.nii.ac.jp/ka/topojson/2020/14/r2ka14206.topojson" target="_blank" rel="noopener noreferrer">小田原市のTopoJSON</a> を保存して選択：</label> <input id="town-file" type="file" accept=".topojson,.json,.geojson,application/json"></p>
-      <p><a href="https://odawara-digital-museum.jp/selection/definition/39/" target="_blank" rel="noopener noreferrer">文久図の解説</a> ／ <a href="https://www.city.odawara.kanagawa.jp/global-image/units/60592/1-20200523095935.pdf" target="_blank" rel="noopener noreferrer">小田原市・城下の町割</a> ／ <a href="https://www.city.odawara.kanagawa.jp/about/introduction/history/timei.html" target="_blank" rel="noopener noreferrer">町人地</a> ／ <a href="https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html" target="_blank" rel="noopener noreferrer">歴史的風致</a></p>
+      <p>地図の全市域と各町丁・字の形は2020年国勢調査境界。現代の形が拡大時も航空写真上の位置と一致するよう、共有辺のTopoJSONを使用します。現在の小田原市域は江戸期から同じ行政区域だったわけではありません。歴史的な街区・屋敷・村界を示すものではありません。</p>
+      <p>史料モードは、史料に記載された地区の現代区域を着色する索引です。町丁全域で同一の身分・生業が確認されたわけではありません。予想モードは地域史と旧集落名などから作った低〜中の確からしさの仮説であり、史料から得た人口割合や精密な復元ではありません。時期内の変化も単純化しています。</p>
+      <p>武士の石高別、農家の資産別、町人の資産別分布や世帯別分布は未判定。文久図の屋敷割や歴史地籍図を現代座標へ幾何補正して照合する作業は未完了です。表示地点も概略で、航空写真は現代のものです。個人情報を含むスクリーンショットは公開していません。</p>
+      <p>境界データの取得に失敗した場合は <button type="button" id="retry-boundaries">再読み込み</button>。</p>
+      <p><a href="https://odawara-digital-museum.jp/selection/definition/39/" target="_blank" rel="noopener noreferrer">文久図</a> ／ <a href="https://www.city.odawara.kanagawa.jp/global-image/units/60592/1-20200523095935.pdf" target="_blank" rel="noopener noreferrer">城下の町割</a> ／ <a href="https://www.city.odawara.kanagawa.jp/about/introduction/history/timei.html" target="_blank" rel="noopener noreferrer">旧町名</a> ／ <a href="https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html" target="_blank" rel="noopener noreferrer">小田原市・歴史的風致</a></p>
     </details>
-    <p>背景地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院・地理院タイル</a>。任意表示の町丁境界：<a href="https://geoshape.ex.nii.ac.jp/ka/resource/14206.html" target="_blank" rel="noopener noreferrer">『国勢調査町丁・字等別境界データセット』（CODH作成）「令和2年国勢調査町丁・字等別境界データ」（e-Stat）を加工 doi:10.20676/00000450</a>（CC BY 4.0）。2026年12月11日照合。</p>
+    <p>背景地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院・地理院タイル</a>。境界：<a href="https://geoshape.ex.nii.ac.jp/ka/resource/14206.html" target="_blank" rel="noopener noreferrer">『国勢調査町丁・字等別境界データセット』（CODH作成）「令和2年国勢調査町丁・字等別境界データ」（e-Stat）を加工 doi:10.20676/00000450</a>（CC BY 4.0）。2026年12月11日照合。</p>
   </footer>
 </body>
 </html>
