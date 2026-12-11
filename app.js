@@ -66,7 +66,7 @@
     renderList();
     if(townError)status('市域の境界データを読み込めません。再読み込みしてください。');
     else if(!features.length)status('市域の境界データを読み込んでいます…');
-    else status(`${periods[period]}・${mode==='evidence'?'史料':'予想分布'}：小田原市全域を${features.length}面で表示。白い線は2020年の町丁境界です。`);
+    else status(`${periods[period]}・${mode==='evidence'?'史料':'予想分布'}：現代の町丁${features.length}面を表示。歴史的な区画線は未復元です。`);
   }
   // TopoJSON arcs share edge coordinates, avoiding visible seams at high zoom.
   function topologyFeatures(topology, objectName){
