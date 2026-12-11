@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#102a32">
   <title>小田原｜時代別の居住・生業地図</title>
   <link rel="stylesheet" href="vendor/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
   <script defer src="model.js?v=3"></script>
-  <script defer src="app.js?v=11"></script>
+  <script defer src="app.js?v=12"></script>
 </head>
 <body>
   <header>
@@ -75,6 +75,30 @@
       <p>GitHubに追加された調査記録を参照しています。個別家・地域産業の存在を、町丁全体の階層や正確な敷地境界には置き換えていません。</p>
       <div id="research-list"></div>
       <details><summary>年代・位置が未照合の史料 <span id="background-count"></span>件</summary><div id="research-background"></div></details>
+    </section>
+    <section class="catalog" aria-label="施設・史跡・旧町名の調査台帳">
+      <details id="catalog">
+        <summary>施設・史跡・旧町名を探す <span id="catalog-total">調査台帳を読み込み中…</span></summary>
+        <p>市・県の公開索引を横断した調査台帳です。項目には重複があります。施設や旧町名碑の現所在地を、当時の居住階層や歴史的境界とはみなしません。</p>
+        <div class="catalog-controls">
+          <label for="catalog-type">種類</label>
+          <select id="catalog-type">
+            <option value="all">すべて</option>
+            <option value="official_designated_heritage_2023">指定文化財・史跡</option>
+            <option value="historical_town_name_markers">旧町名碑</option>
+            <option value="registered_historic_buildings">登録建造物</option>
+            <option value="street_museums">街かど博物館</option>
+            <option value="archaeology_guides">遺跡・発掘ガイド</option>
+            <option value="prefectural_archives_odawara_provenance">県立公文書館の所蔵資料</option>
+          </select>
+          <label for="catalog-search">名称・地域で検索</label>
+          <input id="catalog-search" type="search" placeholder="例：板橋、城、国府津" autocomplete="off">
+        </div>
+        <p id="catalog-count" role="status">読み込み中…</p>
+        <div id="catalog-list"></div>
+        <button type="button" id="catalog-more" hidden>さらに25件表示</button>
+        <p class="catalog-foot"><a href="https://github.com/RashiandLau/odawara-history-map/blob/main/research/facility-survey.md" target="_blank" rel="noopener noreferrer">調査方法・未照合の項目を読む ↗</a></p>
+      </details>
     </section>
   </main>
   <footer>

@@ -53,6 +53,15 @@ BUILDINGS = [
     ("旧石田家国府津別邸洋館", "昭和16年"),
 ]
 
+# Broad modern districts from the city's published building list. These are
+# search hints, never house coordinates or historical property boundaries.
+BUILDING_DISTRICTS = [
+    "南町", "南町", "板橋", "板橋", "板橋", "本町", "本町", "風祭", "風祭",
+    "国府津", "国府津", "国府津", "南町", "鴨宮", "国府津",
+    "板橋", "板橋", "板橋", "板橋", "板橋", "板橋", "板橋", "板橋",
+    "栄町", "栄町", "本町", "板橋", "国府津", "国府津",
+]
+
 MUSEUMS = [
     ("小田原駅周辺", "小田原駅前梅干博物館（ちん里う本店）", "明治4年創業・梅干用漬け樽", "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area1.html"),
     ("小田原駅周辺", "倭紙茶舗（小田原 江嶋）", "寛文元年創業・江戸末期の財産台帳・昭和3年再建商家", "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area1.html"),
@@ -131,8 +140,10 @@ def build(heritage_csv, marker_pdf):
         "source_url": MARKER_SOURCE, "review_state": "official_map_label_transcribed",
         "boundary_verified": False,
     } for number, (name, page) in sorted(parse_markers(marker_pdf).items())]
+    assert len(BUILDING_DISTRICTS) == len(BUILDINGS) == 29
     buildings = [{
-        "id": f"building-{n:02d}", "name": name, "city_list_construction_period": date,
+        "id": f"building-{n:02d}", "name": name, "district": BUILDING_DISTRICTS[n - 1],
+        "city_list_construction_period": date,
         "source_url": BUILDING_SOURCE, "review_state": "official_index_only",
         "boundary_verified": False,
     } for n, (name, date) in enumerate(BUILDINGS, 1)]

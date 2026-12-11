@@ -4,6 +4,21 @@
   const model = window.ODAWARA_MODEL;
   const records = window.ODAWARA_DATA || [];
   let researchRecords = [];
+  let catalogRecords = [], catalogLoading = false, catalogLimit = 25;
+  const catalogLabels = {
+    official_designated_heritage_2023:'指定文化財・史跡（2023年公開一覧）',
+    historical_town_name_markers:'旧町名碑',
+    registered_historic_buildings:'登録建造物',
+    street_museums:'街かど博物館',
+    archaeology_guides:'遺跡・発掘ガイド',
+    prefectural_archives_odawara_provenance:'県立公文書館の所蔵資料'
+  };
+  const reviewLabels = {
+    official_index_only:'公式一覧を確認・個別資料は未読',
+    official_map_label_transcribed:'市の公開地図から名称を転記・位置は未照合',
+    official_description_reviewed:'市の紹介文を確認',
+    pdf_obtained_partial_read:'PDFを取得・一部を確認'
+  };
   const periods = {edo:'江戸末期',meiji:'明治',taisho:'大正',showa:'昭和初期'};
   const labels = {confirmed:'史料で事例を確認・位置は概略',inferred:'地域史で確認・地点は推定'};
   let period = 'edo', mode = 'evidence';
@@ -40,6 +55,18 @@
         const a=document.createElement('a');a.href=record.source_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='市の解説を開く ↗';
         $('detail').append(p,a);
       }
+    }
+    const buildings=catalogRecords.filter(record=>record.group==='registered_historic_buildings' &&
+      (name===record.district || name.startsWith(record.district)));
+    if(buildings.length){
+      const heading=document.createElement('h3');heading.textContent=`同じ現代地区の登録建造物（${buildings.length}件）`;
+      const paragraph=document.createElement('p');paragraph.textContent='市の公開一覧にある建物です。建築年代・現代の地区名は、選択中の時代における居住階層や旧境界を証明しません。';
+      const list=document.createElement('ul');
+      for(const building of buildings){
+        const row=document.createElement('li');row.textContent=`${building.name}（市の掲載年代：${building.city_list_construction_period}）`;list.append(row);
+      }
+      const source=document.createElement('a');source.href=buildings[0].source_url;source.target='_blank';source.rel='noopener noreferrer';source.textContent='市の登録建造物一覧 ↗';
+      $('detail').append(heading,paragraph,list,source);
     }
   }
   function renderList(){
@@ -83,6 +110,50 @@
       researchRecords=Array.isArray(json.records)?json.records:[];
       renderResearch();
     }catch{$('research-list').textContent='追加資料を読み込めません。';}
+  }
+  function catalogCard(item){
+    const article=document.createElement('article');article.className='catalog-record';
+    const title=document.createElement('strong');title.textContent=item.name;
+    const group=document.createElement('span');group.className='catalog-tag';group.textContent=catalogLabels[item.group]||item.group;
+    const facts=document.createElement('p');
+    facts.textContent=[item.category,item.kind,item.district&&`現代の地区：${item.district}`,
+      item.area&&`掲載地域：${item.area}`,item.city_list_construction_period&&`市の掲載年代：${item.city_list_construction_period}`,
+      item.published_exhibit_or_trade,item.pdf_page&&`市の地図 p.${item.pdf_page}`].filter(Boolean).join(' · ');
+    const review=document.createElement('p');review.className='catalog-review';
+    review.textContent=`確認状況：${reviewLabels[item.review_state]||'未照合'}。歴史的な居住境界・個々の居住階層は未確認。`;
+    const source=document.createElement('a');source.href=item.source_url;source.target='_blank';source.rel='noopener noreferrer';source.textContent='公式資料 ↗';
+    article.append(title,group,facts,review,source);return article;
+  }
+  function renderCatalog(){
+    if(!$('catalog').open || !catalogRecords.length)return;
+    const type=$('catalog-type').value;
+    const query=$('catalog-search').value.trim().toLocaleLowerCase('ja-JP');
+    const filtered=catalogRecords.filter(item=>(type==='all'||item.group===type) &&
+      [item.name,item.category,item.kind,item.district,item.area,item.city_list_construction_period,
+        item.published_exhibit_or_trade].filter(Boolean).join(' ').toLocaleLowerCase('ja-JP').includes(query));
+    $('catalog-count').textContent=`${filtered.length}件中${Math.min(catalogLimit,filtered.length)}件を表示`;
+    const fragment=document.createDocumentFragment();
+    for(const item of filtered.slice(0,catalogLimit))fragment.append(catalogCard(item));
+    $('catalog-list').replaceChildren(fragment);
+    if(!filtered.length)$('catalog-list').textContent='該当なし。検索語や種類を変更してください。';
+    $('catalog-more').hidden=catalogLimit>=filtered.length;
+  }
+  async function loadCatalog(){
+    if(catalogLoading||catalogRecords.length)return;
+    catalogLoading=true;
+    try{
+      const response=await fetch('research/facility-survey-index-2026-12-11.json');
+      if(!response.ok)throw Error(`HTTP ${response.status}`);
+      const json=await response.json();
+      catalogRecords=Object.entries(json.collections||{}).flatMap(([group,items])=>
+        Array.isArray(items)?items.map(item=>({...item,group})):[]);
+      if(!catalogRecords.length)throw Error('empty index');
+      $('catalog-total').textContent=`${catalogRecords.length}項目・6分類`;
+      renderCatalog();
+    }catch{
+      $('catalog-total').textContent='読み込みに失敗';
+      $('catalog-count').textContent='調査台帳を読めませんでした。閉じて開き直すと再試行します。';
+    }finally{catalogLoading=false;}
   }
   function style(feature){
     const item=classify(feature), category=item?item.category:'unknown';
@@ -154,6 +225,10 @@
     renderMap();
   });
   $('search').addEventListener('input',renderList);
+  $('catalog').addEventListener('toggle',()=>{if($('catalog').open){if(catalogRecords.length)renderCatalog();else loadCatalog();}});
+  $('catalog-type').addEventListener('change',()=>{catalogLimit=25;renderCatalog();});
+  $('catalog-search').addEventListener('input',()=>{catalogLimit=25;renderCatalog();});
+  $('catalog-more').addEventListener('click',()=>{catalogLimit+=25;renderCatalog();});
   $('opacity').addEventListener('input',renderMap);
   $('basemap').addEventListener('change',()=>{if(map)setTiles();});
   $('reset').addEventListener('click',()=>{if(cityLayer)map.fitBounds(cityLayer.getBounds(),{padding:[12,12]});});
@@ -161,5 +236,5 @@
   if(!window.L){status('地図ライブラリを読み込めませんでした。通信可能なSafariで再読み込みしてください。');return;}
   map=L.map('map',{touchZoom:true,dragging:true,zoomControl:true,scrollWheelZoom:true,tap:false}).setView([35.252,139.159],13);
   map.on('click',()=>detail('市域外または未判定の地点',['小田原市内は現代の町丁・字境界に沿って着色しています。灰色は未調査・複合・判定困難です。']));
-  setTiles();renderMap();loadBoundaries();loadResearch();
+  setTiles();renderMap();loadBoundaries();loadResearch();loadCatalog();
 })();

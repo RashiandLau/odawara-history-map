@@ -2342,7 +2342,8 @@
         "city_list_construction_period": "大正13年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "南町"
       },
       {
         "id": "building-02",
@@ -2350,7 +2351,8 @@
         "city_list_construction_period": "昭和12年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "南町"
       },
       {
         "id": "building-03",
@@ -2358,7 +2360,8 @@
         "city_list_construction_period": "大正13年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-04",
@@ -2366,7 +2369,8 @@
         "city_list_construction_period": "昭和21〜23年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-05",
@@ -2374,7 +2378,8 @@
         "city_list_construction_period": "大正9年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-06",
@@ -2382,7 +2387,8 @@
         "city_list_construction_period": "大正14年頃",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "本町"
       },
       {
         "id": "building-07",
@@ -2390,7 +2396,8 @@
         "city_list_construction_period": "大正15年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "本町"
       },
       {
         "id": "building-08",
@@ -2398,7 +2405,8 @@
         "city_list_construction_period": "明治中期",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "風祭"
       },
       {
         "id": "building-09",
@@ -2406,7 +2414,8 @@
         "city_list_construction_period": "平成12年移築",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "風祭"
       },
       {
         "id": "building-10",
@@ -2414,7 +2423,8 @@
         "city_list_construction_period": "昭和2年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "国府津"
       },
       {
         "id": "building-11",
@@ -2422,7 +2432,8 @@
         "city_list_construction_period": "大正5年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "国府津"
       },
       {
         "id": "building-12",
@@ -2430,7 +2441,8 @@
         "city_list_construction_period": "昭和10年代",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "国府津"
       },
       {
         "id": "building-13",
@@ -2438,7 +2450,8 @@
         "city_list_construction_period": "明治末期〜大正初期",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "南町"
       },
       {
         "id": "building-14",
@@ -2446,7 +2459,8 @@
         "city_list_construction_period": "安政4〜5年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "鴨宮"
       },
       {
         "id": "building-15",
@@ -2454,7 +2468,8 @@
         "city_list_construction_period": "寛政12年／昭和33年改修",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "国府津"
       },
       {
         "id": "building-16",
@@ -2462,7 +2477,8 @@
         "city_list_construction_period": "明治36年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-17",
@@ -2470,7 +2486,8 @@
         "city_list_construction_period": "大正12年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-18",
@@ -2478,7 +2495,8 @@
         "city_list_construction_period": "大正前期",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-19",
@@ -2486,7 +2504,8 @@
         "city_list_construction_period": "大正前期",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-20",
@@ -2494,7 +2513,8 @@
         "city_list_construction_period": "大正前期",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-21",
@@ -2502,7 +2522,8 @@
         "city_list_construction_period": "大正期",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-22",
@@ -2510,7 +2531,8 @@
         "city_list_construction_period": "明治後期",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-23",
@@ -2518,7 +2540,8 @@
         "city_list_construction_period": "大正12年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-24",
@@ -2526,7 +2549,8 @@
         "city_list_construction_period": "昭和16年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "栄町"
       },
       {
         "id": "building-25",
@@ -2534,7 +2558,8 @@
         "city_list_construction_period": "昭和16年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "栄町"
       },
       {
         "id": "building-26",
@@ -2542,7 +2567,8 @@
         "city_list_construction_period": "昭和7年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "本町"
       },
       {
         "id": "building-27",
@@ -2550,7 +2576,8 @@
         "city_list_construction_period": "昭和30年頃",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "板橋"
       },
       {
         "id": "building-28",
@@ -2558,7 +2585,8 @@
         "city_list_construction_period": "大正13年／昭和50年頃改修",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "国府津"
       },
       {
         "id": "building-29",
@@ -2566,7 +2594,8 @@
         "city_list_construction_period": "昭和16年",
         "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
         "review_state": "official_index_only",
-        "boundary_verified": false
+        "boundary_verified": false,
+        "district": "国府津"
       }
     ],
     "street_museums": [
