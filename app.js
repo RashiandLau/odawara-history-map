@@ -3,10 +3,11 @@
   const $ = id => document.getElementById(id);
   const model = window.ODAWARA_MODEL;
   const records = window.ODAWARA_DATA || [];
+  let researchRecords = [];
   const periods = {edo:'江戸末期',meiji:'明治',taisho:'大正',showa:'昭和初期'};
   const labels = {confirmed:'史料で事例を確認・位置は概略',inferred:'地域史で確認・地点は推定'};
   let period = 'edo', mode = 'evidence';
-  let map, tiles, cityLayer, townLayer, markerLayer, features = [], townError = false;
+  let map, tiles, cityLayer, townLayer, features = [], townError = false;
   const status = message => { $('status').textContent = message; };
   const visible = () => records.filter(item => item.periods.includes(period));
   function detail(title, lines, source) {
@@ -16,7 +17,7 @@
     if(source){const a=document.createElement('a');a.href=source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='根拠・参考資料を開く ↗';panel.append(a);}
   }
   function recordDetail(item){
-    detail(item.name,[`${item.area} ｜ ${item.year} ｜ ${labels[item.status]}`,item.note,'四角は概略地点です。周辺全戸の職業や階層を示しません。'],item.source);
+    detail(item.name,[`${item.area} ｜ ${item.year} ｜ ${labels[item.status]}`,item.note,'地名から中心付近へ移動しますが、正確な敷地位置ではありません。周辺全戸の職業や階層を示しません。'],item.source);
   }
   function classify(feature){
     const p=feature.properties||{};
@@ -46,24 +47,45 @@
       article.append(button);$('list').append(article);
     }
   }
+  function researchCard(item){
+    const article=document.createElement('article');article.className='source-record';
+    const heading=document.createElement('strong');heading.textContent=`${item.area}｜${item.classification}`;
+    const periodLine=document.createElement('p');periodLine.textContent=`${item.observed_period}｜${item.scope==='household_case'?'個別家の事例':item.scope==='local_industry'?'地域産業':'歴史的背景'}`;
+    const claim=document.createElement('p');claim.textContent=item.claim;
+    const limit=document.createElement('p');limit.className='source-limit';limit.textContent=`留保：${item.limitation}`;
+    const link=document.createElement('a');link.href=item.source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=`${item.source_title} ↗`;
+    article.append(heading,periodLine,claim,limit,link);return article;
+  }
+  function renderResearch(){
+    const direct=researchRecords.filter(item=>item.period_candidates.includes(period));
+    const background=researchRecords.filter(item=>!item.period_candidates.length);
+    $('research-count').textContent=`この時代の候補${direct.length}件`;
+    $('research-list').replaceChildren(...direct.map(researchCard));
+    if(!direct.length)$('research-list').textContent='直接対応する候補は未収録です。';
+    $('research-background').replaceChildren(...background.map(researchCard));
+    $('background-count').textContent=String(background.length);
+  }
+  async function loadResearch(){
+    try{
+      const response=await fetch('research/evidence-2026-12-11.json');
+      if(!response.ok)throw Error(`HTTP ${response.status}`);
+      const json=await response.json();
+      researchRecords=Array.isArray(json.records)?json.records:[];
+      renderResearch();
+    }catch{$('research-list').textContent='追加資料を読み込めません。';}
+  }
   function style(feature){
     const item=classify(feature), category=item?item.category:'unknown';
-    return {color:'#f3f6eb',weight:1.65,opacity:.93,fillColor:model.categories[category].color,
+    return {color:'#f3f6eb',weight:1.35,opacity:.85,fillColor:model.categories[category].color,
       fillOpacity:Number($('opacity').value)/100,className:item&&mode==='forecast'?'hypothesis-region':'evidence-region'};
   }
   function renderMap(){
     if(!map)return;
     if(townLayer)townLayer.eachLayer(shape=>{shape.setStyle(style(shape.feature));shape.setTooltipContent(`${shape.feature.properties.S_NAME||'名称未収録'}｜${mode==='evidence'?'史料':'予想'}`);});
-    markerLayer.clearLayers();
-    for(const item of visible()){
-      const color=model.categories[item.category].color, cls=item.status==='inferred'?'place-marker estimated':'place-marker';
-      const shape=L.marker([item.lat,item.lng],{icon:L.divIcon({className:'',html:`<span class="${cls}" style="--marker:${color}"></span>`,iconSize:[25,25],iconAnchor:[12,12]})}).addTo(markerLayer);
-      shape.bindTooltip(item.name);shape.on('click',()=>recordDetail(item));
-    }
     $('map-key-title').textContent=mode==='evidence'?'史料で言及された地区':'居住・生業の予想';
     $('map-key-note').textContent=mode==='evidence'?'灰色＝未調査・未収録':'全域を表示・複合区分も予想';
     $('map-caution').textContent=`${mode==='evidence'?'史料':'予想'}｜輪郭は2020年の現代境界・歴史的境界ではありません`;
-    renderList();
+    renderList();renderResearch();
     if(townError)status('市域の境界データを読み込めません。再読み込みしてください。');
     else if(!features.length)status('市域の境界データを読み込んでいます…');
     else status(`${periods[period]}・${mode==='evidence'?'史料':'予想分布'}：現代の町丁${features.length}面を表示。歴史的な区画線は未復元です。`);
@@ -92,7 +114,7 @@
       if(towns.length<100||city.length!==1)throw Error('city or town geometry missing');
       features=towns;townError=false;
       if(townLayer)townLayer.remove();if(cityLayer)cityLayer.remove();
-      cityLayer=L.geoJSON({type:'FeatureCollection',features:city},{style:{color:'#f4f7ef',weight:3.3,opacity:1,fillColor:model.categories.unknown.color,fillOpacity:.62},interactive:false}).addTo(map);
+      cityLayer=L.geoJSON({type:'FeatureCollection',features:city},{style:{color:'#f4f7ef',weight:2.3,opacity:.85,fillColor:model.categories.unknown.color,fillOpacity:.18},interactive:false}).addTo(map);
       townLayer=L.geoJSON({type:'FeatureCollection',features:towns},{style,onEachFeature:(feature,shape)=>{
         shape.options.bubblingMouseEvents=false;
         shape.bindTooltip(`${feature.properties.S_NAME||'名称未収録'}｜${mode==='evidence'?'史料':'予想'}`);
@@ -129,5 +151,5 @@
   if(!window.L){status('地図ライブラリを読み込めませんでした。通信可能なSafariで再読み込みしてください。');return;}
   map=L.map('map',{touchZoom:true,dragging:true,zoomControl:true,scrollWheelZoom:true,tap:false}).setView([35.252,139.159],13);
   map.on('click',()=>detail('市域外または未判定の地点',['小田原市内は現代の町丁・字境界に沿って着色しています。灰色は未調査・複合・判定困難です。']));
-  setTiles();markerLayer=L.layerGroup().addTo(map);renderMap();loadBoundaries();
+  setTiles();renderMap();loadBoundaries();loadResearch();
 })();
