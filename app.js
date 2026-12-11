@@ -2,7 +2,7 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const colors = {ruler:'#a985d9',samurai:'#6f9cdd',villa:'#db88a7',merchant:'#f0ab54','farmer-wealthy':'#dbce74',farmer:'#76bb83',fisher:'#57b9c6'};
-  const labels = {confirmed:'史料で事例を確認・位置は概略',inferred:'地域の生業は史料あり・位置は推定'};
+  const labels = {confirmed:'史料で事例を確認・位置は概略',inferred:'地域史で確認・地点は推定'};
   const bounds = [[35.185,139.085],[35.345,139.245]];
   const records = window.ODAWARA_DATA || [];
   let period = 'edo';
@@ -68,10 +68,10 @@
   function showTowns() {
     if(townLayer){townLayer.remove();townLayer=null;}
     if(!towns||!$('towns').checked)return;
-    townLayer=L.geoJSON(towns,{style:()=>({className:'town-boundary',color:$('basemap').value==='photo'?'#fff8df':'#234b51',weight:2.3,opacity:Number($('opacity').value)/100,fill:false}),onEachFeature:(feature,shape)=>{
+    townLayer=L.geoJSON(towns,{style:()=>({className:'town-boundary',color:$('basemap').value==='photo'?'#fff8df':'#32636c',weight:$('basemap').value==='photo'?1.8:1.5,opacity:Number($('opacity').value)/100,fillColor:'transparent',fillOpacity:0.01}),onEachFeature:(feature,shape)=>{
       const name=feature.properties.S_NAME||'名称未収録';
       shape.bindTooltip(`${name}（2020年の町丁・字）`);
-      shape.on('click',event=>{L.DomEvent.stopPropagation(event);const panel=$('detail');panel.replaceChildren();const h=document.createElement('h2');h.textContent=`${name}｜2020年の町丁・字`;const p=document.createElement('p');p.textContent='この実線は現代の国勢調査の境界です。この時代の身分・生業や屋敷の境界は表しません。色付きの四角をタップして史料事例を確認できます。';panel.append(h,p);});
+      shape.on('click',event=>{L.DomEvent.stopPropagation(event.originalEvent);const panel=$('detail');panel.replaceChildren();const h=document.createElement('h2');h.textContent=`${name}｜2020年の町丁・字`;const p=document.createElement('p');p.textContent='この実線は現代の国勢調査の境界です。この時代の身分・生業や屋敷の境界は表しません。色付きの四角をタップして史料事例を確認できます。';panel.append(h,p);});
     }}).addTo(map);
     townLayer.bringToBack();if(tiles)tiles.bringToBack();
   }
@@ -83,7 +83,7 @@
       const features=data.type==='Topology'?topologyFeatures(data):data.features;
       if(!Array.isArray(features)||features.length<100)throw Error('境界の件数が不足');
       towns={type:'FeatureCollection',features};showTowns();
-      status(`2020年の町丁・字境界 ${features.length}区域を実線で表示。史料事例は${visible().length}件。歴史上の境界ではありません。`);
+      status(`2020年の町丁・字境界 ${new Set(features.map(f=>f.properties.KEY_CODE)).size}地域を実線で表示。史料事例は${visible().length}件。歴史上の境界ではありません。`);
     } catch(error) {status('町丁境界を取得できませんでした。境界データの再読込またはファイル読込をご利用ください。');}
   }
   function setTiles() {
@@ -105,7 +105,7 @@
   $('opacity').addEventListener('input',showTowns);
   $('towns').addEventListener('change',showTowns);
   $('retry-towns').addEventListener('click',loadTowns);
-  $('town-file').addEventListener('change',async event=>{try{const obj=JSON.parse(await event.target.files[0].text());const features=obj.type==='Topology'?topologyFeatures(obj):obj.features;if(!Array.isArray(features)||features.length<100)throw Error();towns={type:'FeatureCollection',features};showTowns();status(`町丁・字境界 ${features.length}区域を実線で表示。歴史上の境界ではありません。`);}catch{status('町丁境界ファイルを読み込めませんでした。小田原市のTopoJSONを選んでください。');}});
+  $('town-file').addEventListener('change',async event=>{try{const obj=JSON.parse(await event.target.files[0].text());const features=obj.type==='Topology'?topologyFeatures(obj):obj.features;if(!Array.isArray(features)||features.length<100)throw Error();towns={type:'FeatureCollection',features};showTowns();status(`町丁・字境界 ${new Set(features.map(f=>f.properties.KEY_CODE)).size}地域を実線で表示。歴史上の境界ではありません。`);}catch{status('町丁境界ファイルを読み込めませんでした。小田原市のTopoJSONを選んでください。');}});
   $('basemap').addEventListener('change',()=>{if(map)setTiles();});
   $('reset').addEventListener('click',()=>{if(map)map.fitBounds(bounds,{padding:[12,12]});});
   if (!window.L) {status('地図ライブラリを読み込めませんでした。通信可能なSafariで再読み込みしてください。'); renderList();return;}
