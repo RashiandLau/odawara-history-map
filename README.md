@@ -15,4 +15,4 @@
 - [小田原市の城下の町割](https://www.city.odawara.kanagawa.jp/global-image/units/60592/1-20200523095935.pdf)、[文久図](https://odawara-digital-museum.jp/selection/definition/39/)、[旧町名](https://www.city.odawara.kanagawa.jp/about/introduction/history/timei.html)、[歴史的風致](https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html)と市の個別文化財解説。各地区・事例をタップすると個別の根拠リンクが開きます。これらの資料だけで全市の階層境界を確定できません。
 - 地図タイル：[国土地理院](https://maps.gsi.go.jp/development/ichiran.html)。現代境界：[CODHの小田原市データ](https://geoshape.ex.nii.ac.jp/ka/resource/14206.html)『国勢調査町丁・字等別境界データセット』（CODH作成）「令和2年国勢調査町丁・字等別境界データ」（e-Stat）を加工 doi:10.20676/00000450（CC BY 4.0）。
 
-`model.js`に二つの表示モードの分類と根拠、`data.js`に個別事例、`app.js`に地図処理があります。`zones.js`は旧版の概略図で、現行サイトからは読み込まれません。GitHub Pages `main` ブランチ `/ (root)` を配信します。
+`model.js`に二つの表示モードの分類と根拠、`data.js`に個別事例、`app.js`に地図処理があります。旧版の手作業概略ポリゴンは削除しました。GitHub Pages `main` ブランチ `/ (root)` を配信します。
