@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#102a32">
+  <title>小田原｜歴史的居住と生業の地図</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyo3F4bK1zf3C+0=" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">ODAWARA · HISTORICAL ATLAS</div>
+    <h1>小田原の歴史的居住と生業</h1>
+    <p>史料に残る個別事例と概略地点を、現在の地図に重ねています。</p>
+  </header>
+  <main>
+    <nav id="periods" aria-label="時代を選択">
+      <button type="button" data-period="edo" aria-pressed="true">江戸末期 <small>1850–1868</small></button>
+      <button type="button" data-period="meiji" aria-pressed="false">明治 <small>1868–1912</small></button>
+      <button type="button" data-period="taisho" aria-pressed="false">大正 <small>1912–1926</small></button>
+      <button type="button" data-period="showa" aria-pressed="false">昭和初期 <small>1926–1945</small></button>
+    </nav>
+    <div class="toolbar">
+      <label for="basemap">背景地図</label>
+      <select id="basemap" aria-label="背景地図">
+        <option value="std">国土地理院・標準地図</option>
+        <option value="photo">国土地理院・航空写真</option>
+      </select>
+      <button type="button" id="reset">小田原全域</button>
+      <label for="opacity">色の濃さ <input id="opacity" type="range" min="10" max="65" value="32"></label>
+    </div>
+    <p id="status" role="status">地図を読み込んでいます…</p>
+    <div id="map" role="application" aria-label="小田原歴史地図。ドラッグで移動、ピンチで拡大縮小。地点をタップして史料を表示"></div>
+    <section class="key" aria-label="地図の凡例">
+      <h2>読み方</h2>
+      <div class="key-grid">
+        <span><i class="swatch" style="--c:#a985d9"></i>城地・藩政施設</span>
+        <span><i class="swatch" style="--c:#6f9cdd"></i>武家地・藩士</span>
+        <span><i class="swatch" style="--c:#db88a7"></i>華族・政財界の別邸</span>
+        <span><i class="swatch" style="--c:#f0ab54"></i>商家・職人</span>
+        <span><i class="swatch" style="--c:#dbce74"></i>上層農家</span>
+        <span><i class="swatch" style="--c:#76bb83"></i>農村・農業</span>
+        <span><i class="swatch" style="--c:#57b9c6"></i>漁業・沿岸</span>
+      </div>
+      <p><span class="symbol confirmed">●</span> 史料で存在・年代を確認した個別事例（点の位置は概略）　<span class="symbol inferred">◌</span> 生業・町域の参考範囲（破線・推定）　<span class="symbol unstudied">○</span> 無着色の地域は時代別の分布未調査・未収録</p>
+      <p class="warning">色は地区全体の身分や住民の多数派を表しません。円の半径は表示用で、歴史上の境界や敷地を表しません。</p>
+    </section>
+    <section id="detail" aria-live="polite"><h2>地図の点・円をタップ</h2><p>史料と位置の精度をここに表示します。</p></section>
+    <section class="records">
+      <h2>この時代の記録 <span id="count"></span></h2>
+      <label for="search">地名・建物・職業から探す</label>
+      <input id="search" type="search" placeholder="例：板橋、商家、鴨宮" autocomplete="off">
+      <div id="list"></div>
+    </section>
+  </main>
+  <footer>
+    <details><summary>調査方法・限界・出典</summary>
+      <p>既存の小田原歴史GIS試作から事例と概略座標を引き継ぎ、小田原市の文化財解説・町名解説と照合しました。地図上の点は施設所在地・町名からの概略照合であり、番地から精密に測位した座標ではありません。点はその年代の建物・居住例があることを示し、その後の全期間に同じ所有者が居住したとは限りません。資料のない地域・時代の階層構成は判定していません。栢山の二宮尊徳生家は18世紀の事例のため江戸末期の確定事例には含めていません。</p>
+      <p><a href="https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/rekishishiryou/rekishisiroezu.html" target="_blank" rel="noopener noreferrer">小田原市・城絵図総説</a> ／ <a href="https://www.city.odawara.kanagawa.jp/about/introduction/history/timei.html" target="_blank" rel="noopener noreferrer">町人地</a> ／ <a href="https://www.city.odawara.kanagawa.jp/about/introduction/history/timei-copy.html" target="_blank" rel="noopener noreferrer">武家地</a> ／ <a href="https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/" target="_blank" rel="noopener noreferrer">登録建造物</a></p>
+    </details>
+    <p>背景地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院・地理院タイル</a>。航空写真は現在の画像で、各時代の写真ではありません。2026年12月11日照合。</p>
+  </footer>
+</body>
+</html>
