@@ -31,7 +31,20 @@
   const labels = {confirmed:'史料で事例を確認・位置は概略',inferred:'地域史で確認・地点は推定'};
   let period = 'edo', mode = 'evidence';
   let map, tiles, cityLayer, townLayer, features = [], townError = false;
+  let refreshTimer, mapResizeObserver;
   const status = message => { $('status').textContent = message; };
+  // Mobile Safari can change the map's CSS viewport after Leaflet measures it.
+  // Recalculate its viewport and redraw the tile and vector renderers after layout settles.
+  function scheduleMapRefresh(){
+    clearTimeout(refreshTimer);
+    refreshTimer=setTimeout(()=>requestAnimationFrame(()=>{
+      if(!map || !map.getContainer().isConnected)return;
+      map.invalidateSize({pan:false,animate:false});
+      map.fire('moveend');
+      if(townLayer)townLayer.eachLayer(shape=>shape.redraw());
+      if(cityLayer)cityLayer.eachLayer(shape=>shape.redraw());
+    }),100);
+  }
   const visible = () => records.filter(item => item.periods.includes(period));
   function detail(title, lines, source) {
     const panel=$('detail');panel.replaceChildren();
@@ -250,13 +263,14 @@
         shape.on('click',event=>{L.DomEvent.stopPropagation(event.originalEvent);zoneDetail(feature);});
       }}).addTo(map);
       renderMap();
+      scheduleMapRefresh();
     }catch(error){townError=true;status(`市域境界を読めません：${error.message}。再読み込みしてください。`);}
   }
   function setTiles(){
     if(tiles)map.removeLayer(tiles);
     const photo=$('basemap').value==='photo';
     const url=`https://cyberjapandata.gsi.go.jp/xyz/${photo?'seamlessphoto':'std'}/{z}/{x}/{y}.${photo?'jpg':'png'}`;
-    tiles=L.tileLayer(url,{minZoom:5,maxZoom:19,maxNativeZoom:18,attribution:'出典：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院・地理院タイル</a>'}).addTo(map);
+    tiles=L.tileLayer(url,{minZoom:5,maxZoom:19,maxNativeZoom:18,updateWhenIdle:false,keepBuffer:3,attribution:'出典：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院・地理院タイル</a>'}).addTo(map);
     tiles.bringToBack();
     tiles.on('tileerror',()=>status('背景地図の一部を取得できません。通信環境を確認して切り替えてください。'));
   }
@@ -280,11 +294,18 @@
   $('catalog-search').addEventListener('input',()=>{catalogLimit=25;renderCatalog();});
   $('catalog-more').addEventListener('click',()=>{catalogLimit+=25;renderCatalog();});
   $('opacity').addEventListener('input',renderMap);
-  $('basemap').addEventListener('change',()=>{if(map)setTiles();});
+  $('basemap').addEventListener('change',()=>{if(map){setTiles();scheduleMapRefresh();}});
   $('reset').addEventListener('click',()=>{if(cityLayer)map.fitBounds(cityLayer.getBounds(),{padding:[12,12]});});
   $('retry-boundaries').addEventListener('click',loadBoundaries);
   if(!window.L){status('地図ライブラリを読み込めませんでした。通信可能なSafariで再読み込みしてください。');return;}
-  map=L.map('map',{touchZoom:true,dragging:true,zoomControl:true,scrollWheelZoom:true,tap:false}).setView([35.252,139.159],13);
+  map=L.map('map',{touchZoom:true,dragging:true,zoomControl:true,scrollWheelZoom:true,tap:false,preferCanvas:true}).setView([35.252,139.159],13);
   map.on('click',()=>detail('市域外または未判定の地点',['小田原市内は現代の町丁・字境界に沿って着色しています。灰色は未調査・複合・判定困難です。']));
+  if(window.ResizeObserver){mapResizeObserver=new ResizeObserver(scheduleMapRefresh);mapResizeObserver.observe($('map'));}
+  window.visualViewport?.addEventListener('resize',scheduleMapRefresh);
+  window.addEventListener('resize',scheduleMapRefresh);
+  window.addEventListener('orientationchange',()=>setTimeout(scheduleMapRefresh,250));
+  window.addEventListener('pageshow',scheduleMapRefresh);
+  window.addEventListener('load',scheduleMapRefresh);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)scheduleMapRefresh();});
   setTiles();renderMap();loadBoundaries();loadResearch();loadTenure();loadCatalog();
 })();
