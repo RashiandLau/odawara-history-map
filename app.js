@@ -30,7 +30,7 @@
   const periods = {edo:'江戸末期',meiji:'明治',taisho:'大正',showa:'昭和初期'};
   const labels = {confirmed:'史料で事例を確認・位置は概略',inferred:'地域史で確認・地点は推定'};
   let period = 'edo', mode = 'evidence';
-  let map, tiles, cityLayer, townLayer, features = [], townError = false;
+  let map, tiles, baseTiles, cityLayer, townLayer, features = [], townError = false, photoFallback = false;
   let refreshTimer, mapResizeObserver;
   const status = message => { $('status').textContent = message; };
   // Mobile Safari can change the map's CSS viewport after Leaflet measures it.
@@ -226,11 +226,14 @@
     if(townLayer)townLayer.eachLayer(shape=>{shape.setStyle(style(shape.feature));shape.setTooltipContent(`${shape.feature.properties.S_NAME||'名称未収録'}｜${mode==='evidence'?'史料':'予想'}`);});
     $('map-key-title').textContent=mode==='evidence'?'史料で言及された地区':'居住・生業の予想';
     $('map-key-note').textContent=mode==='evidence'?'灰色＝未調査・未収録':'全域を表示・複合区分も予想';
-    $('map-caution').textContent=`${mode==='evidence'?'史料':'予想'}｜輪郭は2020年の現代境界・歴史的境界ではありません`;
+    updateMapCaution();
     renderList();renderResearch();
     if(townError)status('市域の境界データを読み込めません。再読み込みしてください。');
     else if(!features.length)status('市域の境界データを読み込んでいます…');
     else status(`${periods[period]}・${mode==='evidence'?'史料':'予想分布'}：現代の町丁${features.length}面を表示。歴史的な区画線は未復元です。`);
+  }
+  function updateMapCaution(){
+    $('map-caution').textContent=`${mode==='evidence'?'史料':'予想'}｜輪郭は2020年の現代境界・歴史的境界ではありません${photoFallback?'｜写真が欠けた区画は標準地図で補完':''}`;
   }
   // TopoJSON arcs share edge coordinates, avoiding visible seams at high zoom.
   function topologyFeatures(topology, objectName){
@@ -268,11 +271,24 @@
   }
   function setTiles(){
     if(tiles)map.removeLayer(tiles);
+    if(baseTiles)map.removeLayer(baseTiles);
     const photo=$('basemap').value==='photo';
-    const url=`https://cyberjapandata.gsi.go.jp/xyz/${photo?'seamlessphoto':'std'}/{z}/{x}/{y}.${photo?'jpg':'png'}`;
-    tiles=L.tileLayer(url,{minZoom:5,maxZoom:19,maxNativeZoom:18,updateWhenIdle:false,keepBuffer:3,attribution:'出典：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院・地理院タイル</a>'}).addTo(map);
-    tiles.bringToBack();
-    tiles.on('tileerror',()=>status('背景地図の一部を取得できません。通信環境を確認して切り替えてください。'));
+    photoFallback=false;updateMapCaution();
+    const standard='https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png';
+    const aerial='https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg';
+    const options={minZoom:5,maxZoom:19,maxNativeZoom:18,updateWhenIdle:false,keepBuffer:3,attribution:'出典：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院・地理院タイル</a>'};
+    // The aerial set has missing tiles, especially over the sea. Let the standard
+    // map show through any failed image instead of exposing a black rectangle.
+    baseTiles=photo?L.tileLayer(standard,options).addTo(map):null;
+    tiles=L.tileLayer(photo?aerial:standard,options).addTo(map);
+    if(baseTiles)baseTiles.bringToBack();
+    tiles.on('tileerror',event=>{
+      if(photo){
+        event.tile.classList.add('photo-tile-missing');
+        photoFallback=true;updateMapCaution();
+      }else status('標準地図の一部を取得できません。通信環境を確認してください。');
+    });
+    if(baseTiles)baseTiles.on('tileerror',()=>status('背景地図の一部を取得できません。通信環境を確認してください。'));
   }
   $('periods').addEventListener('click',event=>{
     const button=event.target.closest('button[data-period]');if(!button)return;
