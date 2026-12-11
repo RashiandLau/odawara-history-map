@@ -158,7 +158,8 @@
   function style(feature){
     const item=classify(feature), category=item?item.category:'unknown';
     return {color:'#f3f6eb',weight:1.35,opacity:.85,fillColor:model.categories[category].color,
-      fillOpacity:Number($('opacity').value)/100,className:item&&mode==='forecast'?'hypothesis-region':'evidence-region'};
+      fillOpacity:category==='unknown'?.08:Number($('opacity').value)/100,
+      className:item&&mode==='forecast'?'hypothesis-region':'evidence-region'};
   }
   function renderMap(){
     if(!map)return;
@@ -195,7 +196,7 @@
       if(towns.length<100||city.length!==1)throw Error('city or town geometry missing');
       features=towns;townError=false;
       if(townLayer)townLayer.remove();if(cityLayer)cityLayer.remove();
-      cityLayer=L.geoJSON({type:'FeatureCollection',features:city},{style:{color:'#f4f7ef',weight:2.3,opacity:.85,fillColor:model.categories.unknown.color,fillOpacity:.18},interactive:false}).addTo(map);
+      cityLayer=L.geoJSON({type:'FeatureCollection',features:city},{style:{color:'#f4f7ef',weight:2.3,opacity:.85,fillColor:model.categories.unknown.color,fillOpacity:.04},interactive:false}).addTo(map);
       townLayer=L.geoJSON({type:'FeatureCollection',features:towns},{style,onEachFeature:(feature,shape)=>{
         shape.options.bubblingMouseEvents=false;
         shape.bindTooltip(`${feature.properties.S_NAME||'名称未収録'}｜${mode==='evidence'?'史料':'予想'}`);
