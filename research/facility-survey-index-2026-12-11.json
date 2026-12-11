@@ -1,0 +1,2986 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-12-11",
+  "scope": "小田原市の公式公開索引の横断調査。施設・指定品・歴史的町名碑・報告書には重複がある。網羅性は列挙した公的索引の範囲に限定。",
+  "privacy": "個人宅の住所、所有者名、座標、原文・画像を収録しない。公開施設でも立地と当時の住民階層を同一視しない。",
+  "source_snapshots": {
+    "heritage_csv": "2023-12",
+    "markers_pdf": "105設置場所の公開印刷用地図",
+    "registered_buildings": "市の掲載29件",
+    "street_museums": "市の掲載18館",
+    "archaeology": "市が282遺跡と説明するが、全件一覧は文化財課窓口で配布する更新型分布地図にあり、本ファイルでは未収録"
+  },
+  "collections": {
+    "official_designated_heritage_2023": [
+      {
+        "id": "heritage-2023-001",
+        "name": "絹本著色 阿弥陀如来像",
+        "category": "国指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-002",
+        "name": "絹本著色 日蓮上人像",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-003",
+        "name": "絹本著色 真言八祖像",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-004",
+        "name": "絹本著色 安叟禅師像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-005",
+        "name": "紙本著色 菅原道真画像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-006",
+        "name": "杉戸彩色 花鳥図 岡本秋暉筆",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-007",
+        "name": "絹本著色 鉄牛和尚の画像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-008",
+        "name": "紙本著色 西洋童子像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-009",
+        "name": "絹本著色 千手観音二十八部衆像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-010",
+        "name": "絹本淡彩 不動明王像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-011",
+        "name": "絹本著色 両界曼荼羅図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-012",
+        "name": "絹本著色 北条時長像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-013",
+        "name": "絹本著色 十王二使者図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-014",
+        "name": "銅造 大日如来坐像",
+        "category": "国指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-015",
+        "name": "木造 真教坐像",
+        "category": "国指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-016",
+        "name": "木造 十一面観音立像",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-017",
+        "name": "木造 不動明王及両童子立像 附不動像内納入品",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-018",
+        "name": "木造 地蔵菩薩立像",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-019",
+        "name": "銅造 如意輪観音菩薩坐像",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-020",
+        "name": "木造 阿弥陀如来立像",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-021",
+        "name": "木造 釈迦如来立像",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-022",
+        "name": "木造 十一面観音立像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-023",
+        "name": "京福寺の釈迦三尊",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-024",
+        "name": "薬師如来坐像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-025",
+        "name": "木造 薬師如来坐像",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-026",
+        "name": "総世寺の銅鐘",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-027",
+        "name": "勝福寺の銅鐘",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-028",
+        "name": "勝福寺の青銅水鉢",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-029",
+        "name": "紀伊神社の木地椀",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-030",
+        "name": "油田治雄（木泉）作 木像嵌吉祥天像額",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-031",
+        "name": "山中氏の組木",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-032",
+        "name": "刀銘相州住康春",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-033",
+        "name": "北条氏文書（虎ノ朱印文書） 永禄4年",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-034",
+        "name": "北条氏文書（虎ノ朱印文書） 天正7年",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-035",
+        "name": "北条氏文書（虎ノ朱印文書） 天正14年",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-036",
+        "name": "北条氏文書（虎ノ朱印文書） 天正9年",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-037",
+        "name": "蓮上院文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-038",
+        "name": "寳金剛寺文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-039",
+        "name": "青木家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-040",
+        "name": "廣井家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-042",
+        "name": "宝泉寺文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-043",
+        "name": "長善寺文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-044",
+        "name": "浄永寺文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-045",
+        "name": "稲子家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-046",
+        "name": "岩瀬家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-047",
+        "name": "有浦家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-048",
+        "name": "石井家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-049",
+        "name": "小西家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-050",
+        "name": "長谷川家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-051",
+        "name": "平塚家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-052",
+        "name": "吉岡家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-053",
+        "name": "津田家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-054",
+        "name": "細谷家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-055",
+        "name": "原家文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-056",
+        "name": "蓮華寺文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-057",
+        "name": "傅肇寺文書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-058",
+        "name": "和田家文書 （北条家朱印状・北条家定書）",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-059",
+        "name": "小田原市羽根尾貝塚の 縄文時代前期出土品",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-061",
+        "name": "小田原市中里遺跡の 弥生時代中期出土品",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-062",
+        "name": "千代南原遺跡第Ⅳ地点 １号土坑出土土器",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-063",
+        "name": "千代南原遺跡第Ⅳ地点 １号土坑出土鍛冶関係遺物",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-064",
+        "name": "千代寺院跡出土瓦",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-065",
+        "name": "千代南原遺跡第Ⅶ地点 出土木簡",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-066",
+        "name": "二宮尊徳関係資料",
+        "category": "県指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-069",
+        "name": "紙本著彩 小田原城絵図 加藤図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-070",
+        "name": "紙本著彩 小田原城絵図 万治図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-071",
+        "name": "紙本著彩 小田原城絵図 寛文図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-072",
+        "name": "紙本著彩 小田原城絵図 松原図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-073",
+        "name": "紙本著彩 小田原城絵図 享保図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-074",
+        "name": "紙本著彩 小田原城絵図 豊田図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-075",
+        "name": "紙本著彩 小田原城絵図 文政図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-076",
+        "name": "紙本著彩 小田原城絵図 天保図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-077",
+        "name": "紙本著彩 小田原城絵図 弘化図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-078",
+        "name": "紙本著彩 小田原城絵図 文久図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-079",
+        "name": "紙本著彩 小田原城絵図 明治図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-080",
+        "name": "長興山紹太寺の境内絵図",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-081",
+        "name": "鉄牛和尚の血書",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-082",
+        "name": "長興山開発供養塔",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-083",
+        "name": "小田原城再興碑（宝永二年）",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-084",
+        "name": "小田原城再興天守棟札（宝永二年）",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-085",
+        "name": "小田原城内大日一尊種子板碑",
+        "category": "市指定有形文化財",
+        "kind": "美術工芸品",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-086",
+        "name": "勝福寺本堂",
+        "category": "県指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-087",
+        "name": "二宮尊徳生家 茅葺寄棟造 （旧二宮家住宅）",
+        "category": "県指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-088",
+        "name": "小田原城天守模型 木造三重",
+        "category": "県指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-089",
+        "name": "小田原城天守模型 木造三重",
+        "category": "県指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-090",
+        "name": "宗福院地蔵堂",
+        "category": "県指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-091",
+        "name": "居神神社境内の古碑群",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-092",
+        "name": "徳川家康陣地跡の碑",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-093",
+        "name": "北条氏康夫人の墓碑",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-094",
+        "name": "国府津建武古碑",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-095",
+        "name": "曽我祐信宝篋印塔",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-096",
+        "name": "小嶋家の宝篋印塔",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-097",
+        "name": "小嶋家の宝篋印塔・五輪塔",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-098",
+        "name": "勝福寺の仁王門",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-099",
+        "name": "船津家の長屋門",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-100",
+        "name": "正恩寺の鐘楼門",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-101",
+        "name": "上輩寺の五輪塔群",
+        "category": "市指定有形文化財",
+        "kind": "建造物",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-102",
+        "name": "玉寳寺の五百羅漢",
+        "category": "市指定有形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-103",
+        "name": "小田原の道祖神",
+        "category": "市指定有形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-110",
+        "name": "八幡神社の庚申塔群",
+        "category": "市指定有形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-111",
+        "name": "田島人形",
+        "category": "市指定有形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-112",
+        "name": "相模人形芝居下中座",
+        "category": "国指定無形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-113",
+        "name": "多古白山神社の小田原囃子",
+        "category": "県指定無形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-114",
+        "name": "根府川寺山神社の鹿島踊",
+        "category": "県指定無形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-115",
+        "name": "白髭神社の奉射祭",
+        "category": "市指定無形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-116",
+        "name": "寿獅子舞",
+        "category": "市指定無形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-117",
+        "name": "山王原大漁木遣唄",
+        "category": "市指定無形民俗文化財",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-118",
+        "name": "小田原城跡",
+        "category": "国指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-130",
+        "name": "石垣山",
+        "category": "国指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-132",
+        "name": "江戸城石垣石丁場跡 （早川石丁場群関白沢支群）",
+        "category": "国指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-133",
+        "name": "石橋山古戦場のうち与一塚 及び文三堂",
+        "category": "県指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-135",
+        "name": "明治天皇宮ノ前行在所跡 （旧清水金左衛門本陣跡）",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-136",
+        "name": "明治天皇本町行在所跡 （旧片岡本陣跡）",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-137",
+        "name": "平成輔の墓所",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-138",
+        "name": "北条氏政・氏照の墓所",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-139",
+        "name": "中世集石墓",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-140",
+        "name": "久野諏訪ノ原4号古墳",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-141",
+        "name": "稲葉一族の墓所と鉄牛和尚の寿塔",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-143",
+        "name": "久野1号古墳",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-144",
+        "name": "大久保一族の墓所",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-145",
+        "name": "桐大内蔵の墓所",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-146",
+        "name": "田島及び羽根尾横穴古墳",
+        "category": "市指定史跡",
+        "kind": "その他",
+        "priority": "high",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-150",
+        "name": "早川のビランジュ",
+        "category": "国指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-151",
+        "name": "勝福寺の大イチョウ",
+        "category": "県指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-152",
+        "name": "神奈川県立小田原高等学校の樹叢",
+        "category": "県指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-153",
+        "name": "勝福寺と八幡神社境内の樹叢",
+        "category": "県指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-154",
+        "name": "中津層群神沢層産出の脊椎動物化石",
+        "category": "県指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-155",
+        "name": "御感の藤",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-156",
+        "name": "長興山の枝垂桜",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-157",
+        "name": "光照寺の柊（ヒイラギ）",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-158",
+        "name": "長興山鉄牛和尚寿塔付近の樹叢",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-159",
+        "name": "上輩寺の乳イチョウ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-160",
+        "name": "総世寺のカヤ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-161",
+        "name": "小田原城跡のイヌマキ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-162",
+        "name": "前川近戸神社の社叢",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-163",
+        "name": "小田原城跡本丸の巨松",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-164",
+        "name": "小田原城跡のビャクシン",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-165",
+        "name": "王子神社の杉",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-166",
+        "name": "入生田のカゴノキ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-167",
+        "name": "眞樂寺のボダイジュ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-168",
+        "name": "菅原神社のムクノキ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-169",
+        "name": "眞福寺のタブノキ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-170",
+        "name": "眞福寺のイトヒバ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-171",
+        "name": "紀伊神社の社叢",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-172",
+        "name": "廣済寺のカキ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-173",
+        "name": "瑞雲寺のモッコク",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-175",
+        "name": "三島神社のケヤキ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "heritage-2023-176",
+        "name": "須賀神社のクスノキ",
+        "category": "市指定天然記念物",
+        "kind": "その他",
+        "priority": "context",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/municipality/itpolicy/p25549.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      }
+    ],
+    "historical_town_name_markers": [
+      {
+        "id": "marker-001",
+        "name": "新宿町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-002",
+        "name": "万町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-003",
+        "name": "青物町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-004",
+        "name": "高梨町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-005",
+        "name": "宮前町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-006",
+        "name": "代官町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-007",
+        "name": "中宿町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-008",
+        "name": "茶畑町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-009",
+        "name": "欄干橋町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-010",
+        "name": "筋違橋町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-011",
+        "name": "山角町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-012",
+        "name": "古新宿町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-013",
+        "name": "古新宿町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-014",
+        "name": "新宿町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-015",
+        "name": "万町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-016",
+        "name": "宮前町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-017",
+        "name": "市場横丁",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-018",
+        "name": "千度小路",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-019",
+        "name": "新道",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-020",
+        "name": "本町",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-021",
+        "name": "新道",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-022",
+        "name": "本町",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-023",
+        "name": "南横町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-024",
+        "name": "欄干橋町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-025",
+        "name": "筋違橋町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-026",
+        "name": "山角町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-027",
+        "name": "竹花町",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-028",
+        "name": "竹花町",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-029",
+        "name": "須藤町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-030",
+        "name": "須藤町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-031",
+        "name": "大工町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-032",
+        "name": "大工町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-033",
+        "name": "台宿町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-034",
+        "name": "台宿町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-035",
+        "name": "一丁田町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-036",
+        "name": "一丁田町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-037",
+        "name": "青物町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-038",
+        "name": "竹花広小路",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-039",
+        "name": "先町",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-040",
+        "name": "裏組",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-041",
+        "name": "新蔵",
+        "pdf_page": 5,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-042",
+        "name": "揚土",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-043",
+        "name": "高部屋",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-044",
+        "name": "錦織町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-045",
+        "name": "日向屋敷",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-046",
+        "name": "上幸田",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-047",
+        "name": "上幸田",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-048",
+        "name": "下幸田",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-049",
+        "name": "薮幸田",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-050",
+        "name": "弁財天",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-051",
+        "name": "弁財天",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-052",
+        "name": "林学",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-053",
+        "name": "林学",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-054",
+        "name": "林学横丁",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-055",
+        "name": "本源寺前",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-056",
+        "name": "七枚橋",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-057",
+        "name": "山上横丁",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-058",
+        "name": "誓願町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-059",
+        "name": "御用所",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-060",
+        "name": "大手前",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-061",
+        "name": "大手前",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-062",
+        "name": "唐人町",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-063",
+        "name": "唐人町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-064",
+        "name": "鍋町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-065",
+        "name": "宮小路",
+        "pdf_page": 4,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-066",
+        "name": "安斎町",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-067",
+        "name": "安斎小路",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-068",
+        "name": "狩野殿小路",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-069",
+        "name": "諸白小路",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-070",
+        "name": "天神小路",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-071",
+        "name": "御厩小路",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-072",
+        "name": "御花畑",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-073",
+        "name": "水主長屋",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-074",
+        "name": "町組",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-075",
+        "name": "大久寺小路",
+        "pdf_page": 11,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-076",
+        "name": "御組長屋",
+        "pdf_page": 11,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-077",
+        "name": "御組長屋",
+        "pdf_page": 11,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-078",
+        "name": "大新馬場",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-079",
+        "name": "中新馬場",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-080",
+        "name": "手代町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-081",
+        "name": "花ノ木",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-082",
+        "name": "八反畑",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-083",
+        "name": "十王町・抹香町",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-084",
+        "name": "金箆小路",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-085",
+        "name": "鍋弦小路",
+        "pdf_page": 5,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-086",
+        "name": "林学小路",
+        "pdf_page": 3,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-087",
+        "name": "先町",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-088",
+        "name": "小峰",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-089",
+        "name": "八幡山",
+        "pdf_page": 9,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-090",
+        "name": "小峰畑",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-091",
+        "name": "毒榎平",
+        "pdf_page": 9,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-092",
+        "name": "御鐘ノ台",
+        "pdf_page": 9,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-093",
+        "name": "御前曲輪",
+        "pdf_page": 9,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-094",
+        "name": "元蔵",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-095",
+        "name": "入谷津",
+        "pdf_page": 5,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-096",
+        "name": "渋取",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-097",
+        "name": "隅屋敷",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-098",
+        "name": "鉄砲矢場",
+        "pdf_page": 10,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-099",
+        "name": "天神山",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-100",
+        "name": "鍛冶曲輪",
+        "pdf_page": 9,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-101",
+        "name": "八幡曲輪",
+        "pdf_page": 6,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-102",
+        "name": "天守裏",
+        "pdf_page": 7,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-103",
+        "name": "半幸町",
+        "pdf_page": 2,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-104",
+        "name": "愛宕下",
+        "pdf_page": 5,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      },
+      {
+        "id": "marker-105",
+        "name": "西海子小路",
+        "pdf_page": 8,
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/topics/tyoumeihi.html",
+        "review_state": "official_map_label_transcribed",
+        "boundary_verified": false
+      }
+    ],
+    "registered_historic_buildings": [
+      {
+        "id": "building-01",
+        "name": "小田原文学館（旧田中光顕別邸）別館",
+        "city_list_construction_period": "大正13年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-02",
+        "name": "小田原文学館（旧田中光顕別邸）本館",
+        "city_list_construction_period": "昭和12年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-03",
+        "name": "松永記念館 葉雨庵",
+        "city_list_construction_period": "大正13年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-04",
+        "name": "松永記念館（旧松永安左ヱ門邸）老欅荘",
+        "city_list_construction_period": "昭和21〜23年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-05",
+        "name": "山月（旧共寿亭）",
+        "city_list_construction_period": "大正9年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-06",
+        "name": "済生堂薬局小西本店店舗",
+        "city_list_construction_period": "大正14年頃",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-07",
+        "name": "だるま料理店主屋",
+        "city_list_construction_period": "大正15年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-08",
+        "name": "千世倭樓 主屋",
+        "city_list_construction_period": "明治中期",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-09",
+        "name": "千世倭樓 土蔵",
+        "city_list_construction_period": "平成12年移築",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-10",
+        "name": "長谷川家住宅店舗及び主屋",
+        "city_list_construction_period": "昭和2年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-11",
+        "name": "長谷川家住宅石蔵",
+        "city_list_construction_period": "大正5年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-12",
+        "name": "神戸屋ふるや店店舗及び主屋",
+        "city_list_construction_period": "昭和10年代",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-13",
+        "name": "清閑亭",
+        "city_list_construction_period": "明治末期〜大正初期",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-14",
+        "name": "岩瀬家住宅主屋",
+        "city_list_construction_period": "安政4〜5年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-15",
+        "name": "寶金剛寺庫裏",
+        "city_list_construction_period": "寛政12年／昭和33年改修",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-16",
+        "name": "旧内野醤油店店舗兼主屋",
+        "city_list_construction_period": "明治36年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-17",
+        "name": "旧内野醤油店新座敷",
+        "city_list_construction_period": "大正12年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-18",
+        "name": "旧内野醤油店店蔵",
+        "city_list_construction_period": "大正前期",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-19",
+        "name": "旧内野醤油店文庫蔵",
+        "city_list_construction_period": "大正前期",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-20",
+        "name": "旧内野醤油店穀藏",
+        "city_list_construction_period": "大正前期",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-21",
+        "name": "旧内野醤油店工場",
+        "city_list_construction_period": "大正期",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-22",
+        "name": "旧内野醤油店稲荷社",
+        "city_list_construction_period": "明治後期",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-23",
+        "name": "旧内野醤油店表塀",
+        "city_list_construction_period": "大正12年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-24",
+        "name": "旧豊島家住宅主屋",
+        "city_list_construction_period": "昭和16年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-25",
+        "name": "旧豊島家住宅門及び塀",
+        "city_list_construction_period": "昭和16年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-26",
+        "name": "小田原宿なりわい交流館（旧角吉店舗）",
+        "city_list_construction_period": "昭和7年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-27",
+        "name": "松永記念館 無住庵",
+        "city_list_construction_period": "昭和30年頃",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-28",
+        "name": "旧石田家国府津別邸主屋",
+        "city_list_construction_period": "大正13年／昭和50年頃改修",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "building-29",
+        "name": "旧石田家国府津別邸洋館",
+        "city_list_construction_period": "昭和16年",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      }
+    ],
+    "street_museums": [
+      {
+        "id": "machihaku-01",
+        "area": "小田原駅周辺",
+        "name": "小田原駅前梅干博物館（ちん里う本店）",
+        "published_exhibit_or_trade": "明治4年創業・梅干用漬け樽",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area1.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-02",
+        "area": "小田原駅周辺",
+        "name": "倭紙茶舗（小田原 江嶋）",
+        "published_exhibit_or_trade": "寛文元年創業・江戸末期の財産台帳・昭和3年再建商家",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area1.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-03",
+        "area": "小田原駅周辺",
+        "name": "のれんと味の博物館（だるま料理店）",
+        "published_exhibit_or_trade": "明治26年創業・大正15年再建・漁業写真",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area1.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-04",
+        "area": "小田原駅周辺",
+        "name": "漆・うつわギャラリー（石川漆器）",
+        "published_exhibit_or_trade": "漆器産業",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area1.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-05",
+        "area": "小田原駅周辺",
+        "name": "漬物・佃煮・惣菜工房（田中屋本店）",
+        "published_exhibit_or_trade": "食品加工業",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area1.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-06",
+        "area": "小田原駅周辺",
+        "name": "砂張ギャラリー鳴物館（柏木美術鋳物研究所）",
+        "published_exhibit_or_trade": "鋳物産業",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area1.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-07",
+        "area": "旧東海道",
+        "name": "陶彩ぎゃらりぃ（松崎屋陶器店）",
+        "published_exhibit_or_trade": "陶器商",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area2.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-08",
+        "area": "旧東海道",
+        "name": "ひもの工房（早瀬幸八商店）",
+        "published_exhibit_or_trade": "干物製造",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area2.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-09",
+        "area": "旧東海道",
+        "name": "かつおぶし博物館（籠常）",
+        "published_exhibit_or_trade": "明治26年創業・かつお節製造",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area2.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-10",
+        "area": "旧東海道",
+        "name": "染め織り館（山田呉服店）",
+        "published_exhibit_or_trade": "明治8年創業・染物型紙",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area2.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-11",
+        "area": "旧東海道",
+        "name": "かまぼこ歴史館（鱗吉）",
+        "published_exhibit_or_trade": "天明元年創業・昭和中期の製造写真",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area2.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-12",
+        "area": "旧東海道",
+        "name": "薬博物館（済生堂薬局小西本店）",
+        "published_exhibit_or_trade": "明治・大正の店写真と薬具",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area2.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-13",
+        "area": "旧東海道",
+        "name": "梅万資料館（欄干橋ちん里う）",
+        "published_exhibit_or_trade": "明治初期創業・梅加工",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area2.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-14",
+        "area": "板橋・早川",
+        "name": "かまぼこ博物館（鈴廣）",
+        "published_exhibit_or_trade": "蒲鉾の製造と原料",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area3.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-15",
+        "area": "板橋・早川",
+        "name": "木地挽き・ろくろ工房（大川木工所）",
+        "published_exhibit_or_trade": "昭和元年創業・木地挽き",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area3.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-16",
+        "area": "板橋・早川",
+        "name": "ひもの体験館（カネタ前田商店）",
+        "published_exhibit_or_trade": "干物製造",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area3.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-17",
+        "area": "板橋・早川",
+        "name": "寄木ギャラリー（露木木工所）",
+        "published_exhibit_or_trade": "寄木細工",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area3.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      },
+      {
+        "id": "machihaku-18",
+        "area": "板橋・早川",
+        "name": "ハチミツ養蜂博物館（朝翠養蜂販売）",
+        "published_exhibit_or_trade": "大正8年創業・養蜂",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/industry/commerce/machihaku-area3.html",
+        "review_state": "official_description_reviewed",
+        "boundary_verified": false
+      }
+    ],
+    "archaeology_guides": [
+      {
+        "id": "guide-01",
+        "name": "羽根尾遺跡群",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-02",
+        "name": "久野諏訪ノ原丘陵の遺跡",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-03",
+        "name": "千代遺跡群",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-04",
+        "name": "永塚遺跡群と下曽我遺跡",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-05",
+        "name": "高田遺跡群・下堀方形居館",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-06",
+        "name": "国府津三ツ俣遺跡",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-07",
+        "name": "石垣山・早川石丁場群関白沢支群",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-08",
+        "name": "久野遺跡群",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-09",
+        "name": "天神山周辺の原始・古代の遺跡",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-10",
+        "name": "八幡山周辺の遺跡",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-11",
+        "name": "酒匂遺跡群",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-12",
+        "name": "中里遺跡",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-13",
+        "name": "曽我遺跡群",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-14",
+        "name": "谷津周辺の遺跡",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-15",
+        "name": "小田原城総構",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-16",
+        "name": "別堀遺跡群",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-17",
+        "name": "小船森遺跡",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-18",
+        "name": "小田原城とその城下・街道沿いのくらし",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "pdf_obtained_partial_read",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-19",
+        "name": "小田原城三の丸・近世武家地",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "pdf_obtained_partial_read",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-20",
+        "name": "小田原城本丸・二の丸",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "guide-21",
+        "name": "ここまでわかった！御用米曲輪",
+        "source_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/property/kouhoushiryou/isekitanboubook.html",
+        "review_state": "pdf_obtained_partial_read",
+        "boundary_verified": false
+      }
+    ],
+    "prefectural_archives_odawara_provenance": [
+      {
+        "id": "pref-archive-01",
+        "name": "内田昭光氏寄贈資料",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-02",
+        "name": "小田原藩士 小川家文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-03",
+        "name": "小田原藩領内浦方文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-04",
+        "name": "相模国足柄下郡小台村文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-05",
+        "name": "相模国足柄下郡小舟村文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-06",
+        "name": "佐倉蔵吉褒賞資料",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-07",
+        "name": "相模国足柄下郡山王原村文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-08",
+        "name": "相模国足柄上郡小田原本町 正恩寺文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-09",
+        "name": "小田原万年町 鈴木家文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-10",
+        "name": "相模国足柄上郡栢山村 善栄寺文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-11",
+        "name": "相模国足柄下郡曽我谷津村文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-12",
+        "name": "神奈川県足柄上郡酒匂村 鮮魚塩物店文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-13",
+        "name": "相模国足柄下郡中曽根村文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      },
+      {
+        "id": "pref-archive-14",
+        "name": "相模国足柄下郡永塚村文書",
+        "source_url": "https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html",
+        "review_state": "official_index_only",
+        "boundary_verified": false
+      }
+    ]
+  }
+}
