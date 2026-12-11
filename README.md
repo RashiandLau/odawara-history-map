@@ -14,4 +14,4 @@
 
 各記録に小田原市の出典リンクを付けています。中心資料は[小田原市の城絵図総説](https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/rekishishiryou/rekishisiroezu.html)、[町人地](https://www.city.odawara.kanagawa.jp/about/introduction/history/timei.html)、[武家地](https://www.city.odawara.kanagawa.jp/about/introduction/history/timei-copy.html)、[文化財建造物](https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/)です。地図タイルは[国土地理院](https://maps.gsi.go.jp/development/ichiran.html)の標準地図・シームレス写真です。
 
-`data.js` には公開史料に関する最小限の地名・説明・概略座標のみを収録しています。Leaflet 1.9.4 を CDN から読み込みます。GitHub Pages の `main` ブランチ `/ (root)` で公開できます。
+`data.js` には公開史料に関する最小限の地名・説明・概略座標のみを収録しています。Leaflet 1.9.4 の CSS は公式配布ファイルを同梱（ライセンスは `vendor/LICENSE.txt`）、JavaScript は CDN から読み込みます。GitHub Pages の `main` ブランチ `/ (root)` で公開できます。
