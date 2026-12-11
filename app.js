@@ -69,6 +69,7 @@
     if(townLayer){townLayer.remove();townLayer=null;}
     if(!towns||!$('towns').checked)return;
     townLayer=L.geoJSON(towns,{style:()=>({className:'town-boundary',color:$('basemap').value==='photo'?'#fff8df':'#32636c',weight:$('basemap').value==='photo'?1.8:1.5,opacity:Number($('opacity').value)/100,fillColor:'transparent',fillOpacity:0.01}),onEachFeature:(feature,shape)=>{
+      shape.options.bubblingMouseEvents=false;
       const name=feature.properties.S_NAME||'名称未収録';
       shape.bindTooltip(`${name}（2020年の町丁・字）`);
       shape.on('click',event=>{L.DomEvent.stopPropagation(event.originalEvent);const panel=$('detail');panel.replaceChildren();const h=document.createElement('h2');h.textContent=`${name}｜2020年の町丁・字`;const p=document.createElement('p');p.textContent='この実線は現代の国勢調査の境界です。この時代の身分・生業や屋敷の境界は表しません。色付きの四角をタップして史料事例を確認できます。';panel.append(h,p);});
