@@ -1,0 +1,39 @@
+name: Import Odawara 2020 boundaries
+on:
+  push:
+    paths:
+      - .github/workflows/import-boundary.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and validate public CODH dataset
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          url='https://geoshape.ex.nii.ac.jp/ka/topojson/2020/14/r2ka14206.topojson'
+          with urlopen(Request(url,headers={'User-Agent':'odawara-history-map/1.0'}),timeout=45) as response:
+              data=json.load(response)
+          assert data['type']=='Topology'
+          geometries=sum((len(o.get('geometries',[])) for o in data['objects'].values()))
+          assert geometries>=130, f'Unexpected geometry count: {geometries}'
+          path=Path('boundaries/odawara-2020.topojson')
+          path.parent.mkdir(exist_ok=True)
+          path.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+          print(f'Validated {geometries} polygons, {path.stat().st_size} bytes')
+          PY
+      - name: Save source data with attribution in repository
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add boundaries/odawara-2020.topojson
+          if ! git diff --cached --quiet; then
+            git commit -m 'Vendor CODH 2020 Odawara boundary data (CC BY 4.0)'
+            git push
+          fi
