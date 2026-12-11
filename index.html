@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#102a32">
   <title>小田原｜時代別の居住・生業地図</title>
   <link rel="stylesheet" href="vendor/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
   <script defer src="model.js?v=3"></script>
-  <script defer src="app.js?v=13"></script>
+  <script defer src="app.js?v=14"></script>
 </head>
 <body>
   <header>
@@ -69,6 +69,24 @@
       <label for="search">地名・建物・職業から探す</label>
       <input id="search" type="search" placeholder="例：板橋、商家、鴨宮" autocomplete="off">
       <div id="list"></div>
+    </section>
+    <section class="tenure" aria-label="家別の土地関係と地主小作の調査">
+      <details id="tenure" open>
+        <summary>家別・地主と小作の調査 <span id="tenure-total">読み込み中…</span></summary>
+        <p>土地の名義、実際の耕作者、小作契約、名主の役職を分けて記録します。1641年の事例は幕末の家に引き継がず、組合の記録は地区の全戸の身分を示しません。現在の地図の境界や個人宅の位置には転用していません。</p>
+        <div class="tenure-controls">
+          <label for="tenure-period">年代</label>
+          <select id="tenure-period">
+            <option value="all">すべての年代</option><option value="edo">江戸末期に対応</option><option value="meiji">明治に対応</option><option value="taisho">大正に対応</option><option value="showa">昭和初期に対応</option><option value="older">対象より古い・年代未照合</option>
+          </select>
+          <label for="tenure-search">家名・地域・関係で検索</label>
+          <input id="tenure-search" type="search" placeholder="例：府川、小作、吉田" autocomplete="off">
+        </div>
+        <p id="tenure-count" role="status"></p>
+        <div id="tenure-list"></div>
+        <details><summary>その他の家別古文書 <span id="other-families-count"></span></summary><div id="other-families"></div></details>
+        <p class="catalog-foot"><a href="https://github.com/RashiandLau/odawara-history-map/blob/main/research/family-land-tenure.md" target="_blank" rel="noopener noreferrer">調査表・史料の読み方と未解決事項 ↗</a></p>
+      </details>
     </section>
     <section class="research" aria-label="追加史料の調査">
       <h2>追加史料の調査 <span id="research-count"></span></h2>

@@ -5,6 +5,14 @@
   const records = window.ODAWARA_DATA || [];
   let researchRecords = [];
   let catalogRecords = [], catalogLoading = false, catalogLimit = 25;
+  let tenureRecords = [], otherFamilyRecords = [];
+  const tenureLabels = {
+    explicit_relation:'家と小作の関係を明記',
+    village_relation:'村・組合の関係（家別未確定）',
+    household_architecture:'農家建築の事例（土地関係未確定）',
+    source_lead:'家別資料の手がかり・原文未抽出',
+    unverified:'家の同定から未確認'
+  };
   const catalogLabels = {
     official_designated_heritage_2023:'指定文化財・史跡（2023年公開一覧）',
     historical_town_name_markers:'旧町名碑',
@@ -110,6 +118,45 @@
       researchRecords=Array.isArray(json.records)?json.records:[];
       renderResearch();
     }catch{$('research-list').textContent='追加資料を読み込めません。';}
+  }
+  function tenureCard(item){
+    const article=document.createElement('article');article.className='tenure-record';
+    const heading=document.createElement('strong');heading.textContent=`${item.area}｜${item.subject}`;
+    const badge=document.createElement('span');badge.className='catalog-tag';badge.textContent=tenureLabels[item.status]||item.status;
+    const time=document.createElement('p');time.textContent=`${item.years}｜${item.relation}`;
+    const claim=document.createElement('p');claim.textContent=item.claim;
+    const limit=document.createElement('p');limit.className='source-limit';limit.textContent=`未確認：${item.limitation}`;
+    const source=document.createElement('a');source.href=item.source_url;source.target='_blank';source.rel='noopener noreferrer';source.textContent=`${item.source_title} ↗`;
+    article.append(heading,badge,time,claim,limit,source);return article;
+  }
+  function renderTenure(){
+    const selected=$('tenure-period').value, query=$('tenure-search').value.trim().toLocaleLowerCase('ja-JP');
+    const filtered=tenureRecords.filter(item=>(selected==='all'||(selected==='older'?!item.periods.length:item.periods.includes(selected))) &&
+      [item.area,item.subject,item.years,item.relation,item.claim,item.limitation].join(' ').toLocaleLowerCase('ja-JP').includes(query));
+    $('tenure-count').textContent=`${filtered.length}件を表示。家と小作の明記、地域の組合、未確認の資料を区別しています。`;
+    $('tenure-list').replaceChildren(...filtered.map(tenureCard));
+    if(!filtered.length)$('tenure-list').textContent='該当する記録はありません。';
+    const others=otherFamilyRecords.filter(item=>[item.area,item.name,item.relation].join(' ').toLocaleLowerCase('ja-JP').includes(query));
+    $('other-families-count').textContent=`${others.length}件`;
+    $('other-families').replaceChildren();
+    for(const item of others){
+      const article=document.createElement('article');article.className='tenure-record';
+      const strong=document.createElement('strong');strong.textContent=`${item.area}｜${item.name}`;
+      const p=document.createElement('p');p.textContent=item.relation;
+      const a=document.createElement('a');a.href=item.source_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='市の解説 ↗';
+      article.append(strong,p,a);$('other-families').append(article);
+    }
+  }
+  async function loadTenure(){
+    try{
+      const response=await fetch('research/family-land-tenure-2026-12-12.json');
+      if(!response.ok)throw Error(`HTTP ${response.status}`);
+      const json=await response.json();
+      tenureRecords=Array.isArray(json.records)?json.records:[];
+      otherFamilyRecords=Array.isArray(json.other_family_archives)?json.other_family_archives:[];
+      $('tenure-total').textContent=`${tenureRecords.length}件の関係・候補、その他${otherFamilyRecords.length}家の資料`;
+      renderTenure();
+    }catch{$('tenure-total').textContent='読み込みに失敗';$('tenure-list').textContent='資料を読めませんでした。';}
   }
   function catalogCard(item){
     const article=document.createElement('article');article.className='catalog-record';
@@ -226,6 +273,8 @@
     renderMap();
   });
   $('search').addEventListener('input',renderList);
+  $('tenure-period').addEventListener('change',renderTenure);
+  $('tenure-search').addEventListener('input',renderTenure);
   $('catalog').addEventListener('toggle',()=>{if($('catalog').open){if(catalogRecords.length)renderCatalog();else loadCatalog();}});
   $('catalog-type').addEventListener('change',()=>{catalogLimit=25;renderCatalog();});
   $('catalog-search').addEventListener('input',()=>{catalogLimit=25;renderCatalog();});
@@ -237,5 +286,5 @@
   if(!window.L){status('地図ライブラリを読み込めませんでした。通信可能なSafariで再読み込みしてください。');return;}
   map=L.map('map',{touchZoom:true,dragging:true,zoomControl:true,scrollWheelZoom:true,tap:false}).setView([35.252,139.159],13);
   map.on('click',()=>detail('市域外または未判定の地点',['小田原市内は現代の町丁・字境界に沿って着色しています。灰色は未調査・複合・判定困難です。']));
-  setTiles();renderMap();loadBoundaries();loadResearch();loadCatalog();
+  setTiles();renderMap();loadBoundaries();loadResearch();loadTenure();loadCatalog();
 })();

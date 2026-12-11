@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-12-12",
+  "scope": "小田原市の公開資料を使った家別・地主小作関係の調査索引。市内の全家・全筆を網羅したものではない。",
+  "rules": [
+    "村に農地や小作人がいた事実を、その村の全戸や資料を伝えた家の職業に転用しない。",
+    "名主・名請人・土地所有者・実際の耕作者・小作人は別の属性として扱う。",
+    "江戸前期の家と幕末の同姓者、異なる資料群の同姓者を系譜確認なしに同一視しない。",
+    "地番と旧地図を照合できていないので、現在の宅地・個人住所・正確な農地ポリゴンを公開しない。",
+    "収録は公開された市・県の解説と索引の読解。非公開原本や市史本文は読了していない。"
+  ],
+  "records": [
+    {"id":"fukawa-shichibei-1641","area":"府川","subject":"名主・七兵衛（1641年の記載）","years":"1641","periods":[],"status":"explicit_relation","relation":"多くの小作人を使ったと市の郷土読本が明記","claim":"府川村検地帳を解説した郷土読本によれば、名請百姓21名のうち七兵衛は7町歩以上の所持者で、屋敷は2反近く、多くの小作人を使った。屋敷あり14名、なし7名。","limitation":"1641年の村と当時の個人についての記述。個々の小作人名、貸借農地の筆、幕末の七兵衛や稲子家との系譜は未照合。","source_title":"小田原市 郷土読本「小田原」・府川村の検地帳","source_url":"https://odawara-digital-museum.jp/kids/book/"},
+    {"id":"fukawa-cadastre-1658","area":"府川","subject":"府川村の名請百姓","years":"1658–1660","periods":[],"status":"village_relation","relation":"名請29名・所持規模の差","claim":"市の郷土読本は、名請29名、1町歩以上12名、2反以下2名と記す。","limitation":"名請と実耕作・近代的所有権は同義ではない。全員を地主または小作人と決められない。","source_title":"小田原市 郷土読本「小田原」・府川村の検地帳","source_url":"https://odawara-digital-museum.jp/kids/book/"},
+    {"id":"nagatsuka-tenant-union","area":"永塚","subject":"永塚小作人組合","years":"1922-01-15","periods":["taisho"],"status":"village_relation","relation":"小作人の組合設立","claim":"小田原市歴史年表は、上府中村永塚で足柄下郡初の小作人組合が結成されたと記す（年表注記[292]）。","limitation":"組合員名・個々の地主・契約条件・農地の位置はこの年表からは分からない。","source_title":"小田原市歴史年表・大正11年","source_url":"https://odawara-digital-museum.jp/chronology/list/?keyword=&limit=50&master_id=&master_kana=%E3%81%82&master_type=1&page=2&search_type=keyword"},
+    {"id":"nagatsuka-cooperation","area":"永塚","subject":"永塚地主小作協調組合","years":"1923-01-31","periods":["taisho"],"status":"village_relation","relation":"地主と小作の協調組合設立","claim":"小田原市歴史年表は、上府中村永塚に地主小作協調組合が結成されたと記す（年表注記[Ⅱ-222]）。","limitation":"1922年の組合との人的関係、個別地主・小作人名、敷地と田畑の位置は未照合。","source_title":"小田原市歴史年表・大正12年","source_url":"https://odawara-digital-museum.jp/chronology/list/?keyword=&limit=50&master_id=&master_kana=%E3%81%82&master_type=1&page=2&search_type=keyword"},
+    {"id":"okubo-forest-rent","area":"板橋・久野周辺（旧大窪村）","subject":"旧大窪村の住民と長興山御料林","years":"1921-03-08〜09","periods":["taisho"],"status":"village_relation","relation":"御料林の借用・小作料をめぐる紛擾","claim":"市の地方新聞記事目録に、旧大窪村住民による長興山御料林の借用決議と小作料をめぐる紛擾の見出しがある。","limitation":"新聞見出し索引のみ。原紙記事未読。現代の町丁・当事者・借地の範囲は未確定。","source_title":"小田原市 小田原地方新聞記事目録・横浜貿易新報1921年3月","source_url":"https://odawara-digital-museum.jp/article/list/?keyword=&limit=50&page=171"},
+    {"id":"iidaoka-reallotment","area":"飯田岡","subject":"旧飯田岡村・家名未特定","years":"1858","periods":["edo"],"status":"village_relation","relation":"被災田畑の耕作可能地を村に供出・再配分","claim":"市歴史年表は、田畑流出と荒地のため耕作可能地の3割を村方へ供出し再配分したと記す（年表注記[県5-241]）。","limitation":"家ごとの出し手・受け手は不明。吉田家の所有・耕作・小作関係を示す記載ではない。","source_title":"小田原市歴史年表・安政5年","source_url":"https://odawara-digital-museum.jp/chronology/list/"},
+    {"id":"fukawa-inago-archive","area":"府川","subject":"稲子家文書","years":"江戸後期～明治","periods":["edo","meiji"],"status":"source_lead","relation":"名主家の年貢・助郷・1790–1861年宗門改帳（64軒）","claim":"村の世帯構成と土地負担を家ごとに突き合わせるための資料群（計4,725点）。","limitation":"市の概要だけで稲子家の所有地や個々の64軒の地主小作関係は判定不可。個人所有で非公開。","source_title":"小田原市 稲子家文書","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-inagoke.html"},
+    {"id":"sogayatsu-hasegawa-archive","area":"曽我谷津","subject":"長谷川家文書","years":"1591–明治","periods":["edo","meiji"],"status":"source_lead","relation":"名主家に伝来した検地帳・村明細・年貢資料","claim":"1591年・1659年検地帳、1686年の田畑等級・反別・年貢の村明細、1855年の藩領年貢資料を含む。","limitation":"村の田畑と長谷川家自身の資産・小作人を同一視できない。個人所有で非公開。","source_title":"小田原市 長谷川家文書","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-hasegawake.html"},
+    {"id":"horinouchi-hiratsuka-archive","area":"堀之内","subject":"平塚家文書","years":"江戸～明治初期","periods":["edo","meiji"],"status":"source_lead","relation":"名主家に伝来した年貢割付・田地売買資料","claim":"土地の名義移動を個別に追える可能性がある。","limitation":"原文の個別名義・小作契約未抽出。名主の役職だけでは地主・自作・小作を分類できない。","source_title":"小田原市 平塚家文書","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-hiratsukake.html"},
+    {"id":"nakazato-hara-archive","area":"中里（旧新屋村）","subject":"原家文書","years":"江戸期","periods":[],"status":"source_lead","relation":"名主家の新田開発・土地・年貢資料","claim":"旧新屋村の新田開発に関係する家の記録。","limitation":"現在の新屋とは別地域。開発者と幕末の地主・耕作者・小作人は同義でない。","source_title":"小田原市 原家文書","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-harake.html"},
+    {"id":"kamonomiya-iwase-house","area":"鴨宮","subject":"岩瀬家住宅主屋","years":"1857–1858頃","periods":["edo"],"status":"household_architecture","relation":"上層農家の建築事例","claim":"市の解説は幕末の建物に上層農家の特徴があると記す。","limitation":"建築上の特徴であり、所有面積・小作契約・正確な農地ではない。旧小田原藩家老の岩瀬家文書との系譜は未確認。","source_title":"小田原市 岩瀬家住宅主屋","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/p23909.html"},
+    {"id":"kobune-funatsu-gate","area":"小船","subject":"船津家長屋門","years":"1829頃","periods":[],"status":"household_architecture","relation":"上層農家の建築事例","claim":"市は上層農家の長屋門として紹介。","limitation":"江戸末期の当主・所有地・小作人の人数は不明。建築年から幕末期の資産を外挿しない。","source_title":"小田原市 船津家長屋門","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/building/k-hunaduke.html"},
+    {"id":"kayama-ninomiya-home","area":"栢山","subject":"二宮尊徳生家","years":"18世紀末～19世紀初頭","periods":[],"status":"household_architecture","relation":"中流農家の生家と洪水後の土地喪失","claim":"市の郷土読本は尊徳の父・利右衛門を中くらいの農家と記し、1791年の洪水で田畑を失ったとする。","limitation":"幕末の二宮家の農地関係を示さない。","source_title":"小田原市 郷土読本「小田原」・二宮尊徳","source_url":"https://odawara-digital-museum.jp/kids/book/"},
+    {"id":"iidaoka-yoshida","area":"飯田岡","subject":"吉田家（個別同定なし）","years":"未確定","periods":[],"status":"unverified","relation":"所有・耕作・地主・小作は未判定","claim":"旧飯田岡村の家別帳簿から同じ家を特定する作業が必要。","limitation":"姓と地名だけで先祖・職業・土地の名義を認定できない。私有地の現住所は公開しない。","source_title":"神奈川県立公文書館・小田原市の資料群一覧","source_url":"https://archives.pref.kanagawa.jp/publications/inventory/collection/odawara.html"},
+    {"id":"odawara-tenancy-deed-lead","area":"旧小田原藩領（所在未照合）","subject":"『小田原市史 史料編近世Ⅱ』小作手形","years":"江戸期・本文未読","periods":[],"status":"source_lead","relation":"小作手形の実在を図書館のレファレンスが確認","claim":"国立国会図書館レファレンス協同データベースの回答は同巻p.259の小作手形に「預ケ口米」の記載があるとする。","limitation":"市史本文未読。人名・村・契約年・地番・貸主借主・小作料は未確認。","source_title":"国立国会図書館 レファレンス協同データベース","source_url":"https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000149821"}
+  ],
+  "other_family_archives": [
+    {"area":"板橋","name":"青木家文書","relation":"石工の記録。農家と判定しない","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-aokike.html"},
+    {"area":"根府川","name":"廣井家文書","relation":"名主・石材事業。文書中の別人「農民徳左衛門」を廣井家と同定しない","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-hiroike.html"},
+    {"area":"小田原藩","name":"岩瀬家文書","relation":"藩家老。鴨宮の同姓住宅との系譜未照合","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-iwaseke.html"},
+    {"area":"小田原藩","name":"有浦家文書","relation":"藩士","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-ariurake.html"},
+    {"area":"城下町","name":"石井家文書","relation":"木挽棟梁・町名主","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-ishiike.html"},
+    {"area":"本町","name":"小西家文書","relation":"町年寄・御用商人・金融業","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-konishike.html"},
+    {"area":"小田原藩","name":"吉岡家文書","relation":"藩士。吉田家と別姓・別資料","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-yoshiokake.html"},
+    {"area":"城下町","name":"津田家文書","relation":"紺屋・染物","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-tsudake.html"},
+    {"area":"沿岸","name":"細谷家文書","relation":"漁業・魚商","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/k-hosoya.html"},
+    {"area":"中島","name":"和田家文書","relation":"16世紀の有力家。対象4時代の農地関係は未判定","source_url":"https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/komonjyo/p26715.html"}
+  ]
+}

@@ -58,3 +58,18 @@
 .catalog .catalog-foot{margin-top:14px}
 #detail ul{padding-left:20px;margin:7px 0}
 #detail li{margin:4px 0}
+.tenure{background:#173941}
+.tenure>details>summary{cursor:pointer;min-height:44px;font-size:17px;font-weight:700}
+.tenure>details>summary span{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.tenure p{font-size:13px;margin:6px 0}
+.tenure-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin:12px 0}
+.tenure-controls label{color:var(--muted);font-size:13px}
+.tenure-controls label:not(:first-child){margin-top:5px}
+.tenure-controls select,.tenure-controls input{width:100%;min-width:0;min-height:44px;background:#21444e;border:1px solid #617d82;border-radius:8px;color:#fff;padding:9px;font-size:16px}
+.tenure-record{padding:11px 0;border-top:1px solid var(--line);font-size:13px}
+.tenure-record strong{display:block;font-size:15px}
+.tenure-record p{overflow-wrap:anywhere}
+.tenure-record .source-limit{color:#f1d4aa}
+.tenure-record a{display:inline-block;padding:6px 0}
+.tenure details details{margin-top:14px}
+.tenure details details summary{cursor:pointer;min-height:42px}
