@@ -31,6 +31,16 @@
        '面と輪郭は2020年国勢調査の町丁・字境界です。歴史的な区画、住居分布、全戸の階層や職業を測量した線ではありません。',
        `現代境界の面積：約${Math.round((Number(p.AREA)||0)/10000)}ha。画面の航空写真も現代のものです。`],
       item?item.source:model.sources.boundary);
+    const related=researchRecords.filter(record=>record.period_candidates.includes(period) &&
+      (record.area===name || (record.area==='本町' && name.startsWith('本町'))));
+    if(related.length){
+      const heading=document.createElement('h3');heading.textContent='この地域に関係する個別史料';$('detail').append(heading);
+      for(const record of related){
+        const p=document.createElement('p');p.textContent=`${record.source_title}：${record.claim} ${record.limitation}（町丁内の所在・全戸の階層は未照合）`;
+        const a=document.createElement('a');a.href=record.source_url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='市の解説を開く ↗';
+        $('detail').append(p,a);
+      }
+    }
   }
   function renderList(){
     const q=$('search').value.trim().toLocaleLowerCase('ja-JP');
