@@ -10,13 +10,13 @@
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
   <script defer src="model.js?v=2"></script>
-  <script defer src="app.js?v=7"></script>
+  <script defer src="app.js?v=8"></script>
 </head>
 <body>
   <header>
     <div class="eyebrow">ODAWARA · HISTORICAL ATLAS</div>
     <h1>小田原の時代別・居住と生業</h1>
-    <p>史料にある地区と、地域史から考えた予想分布を切り替えられます。</p>
+    <p>暫定版：現代町丁で史料の事例と予想を表示。細かな歴史的境界は未復元です。</p>
   </header>
   <main>
     <nav id="periods" aria-label="時代を選択">
@@ -75,7 +75,7 @@
     <details><summary>調査方法・限界・出典</summary>
       <p>地図の全市域と各町丁・字の形は2020年国勢調査境界。現代の形が拡大時も航空写真上の位置と一致するよう、共有辺のTopoJSONを使用します。現在の小田原市域は江戸期から同じ行政区域だったわけではありません。歴史的な街区・屋敷・村界を示すものではありません。</p>
       <p>史料モードは、史料に記載された地区の現代区域を着色する索引です。町丁全域で同一の身分・生業が確認されたわけではありません。予想モードは地域史と旧集落名などから作った低〜中の確からしさの仮説であり、史料から得た人口割合や精密な復元ではありません。時期内の変化も単純化しています。</p>
-      <p>武士の石高別、農家の資産別、町人の資産別分布や世帯別分布は未判定。文久図の屋敷割や歴史地籍図を現代座標へ幾何補正して照合する作業は未完了です。表示地点も概略で、航空写真は現代のものです。個人情報を含むスクリーンショットは公開していません。</p>
+      <p>武士の石高別、農家の資産別、町人の資産別分布や世帯別分布は未判定。小田原市は<a href="https://www.city.odawara.kanagawa.jp/odawaracastle/download/" target="_blank" rel="noopener noreferrer">現代地図に重ねられる文久図</a>を公開していますが、このサイトには画像・屋敷割を転載・復元していません。市の資料が扱うのは城下周辺で、全市域ではありません。表示地点も概略で、航空写真は現代のものです。個人情報を含むスクリーンショットは公開していません。</p>
       <p>境界データの取得に失敗した場合は <button type="button" id="retry-boundaries">再読み込み</button>。</p>
       <p><a href="https://odawara-digital-museum.jp/selection/definition/39/" target="_blank" rel="noopener noreferrer">文久図</a> ／ <a href="https://www.city.odawara.kanagawa.jp/global-image/units/60592/1-20200523095935.pdf" target="_blank" rel="noopener noreferrer">城下の町割</a> ／ <a href="https://www.city.odawara.kanagawa.jp/about/introduction/history/timei.html" target="_blank" rel="noopener noreferrer">旧町名</a> ／ <a href="https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html" target="_blank" rel="noopener noreferrer">小田原市・歴史的風致</a></p>
     </details>
