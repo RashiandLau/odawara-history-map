@@ -8,6 +8,7 @@ window.ODAWARA_MODEL = (() => {
     villa: 'https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html',
     farm: 'https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html',
     fish: 'https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html',
+    sakawa: 'https://www.city.odawara.kanagawa.jp/public/detail/11276/',
     boundary: 'https://geoshape.ex.nii.ac.jp/ka/resource/14206.html'
   };
   const categories = {
@@ -59,6 +60,7 @@ window.ODAWARA_MODEL = (() => {
     if(period==='edo' && has(name,['南町','城山']))return result('samurai','城下周辺の武家地を含む可能性。丁目内の旧屋敷割は照合していない。',sources.samurai);
     if((period==='meiji'||period==='taisho'||period==='showa') && has(name,['南町','城山']))return result('mixed','旧武家地からの用途変化と近代住宅・町場の混在を予想。',sources.villa);
     if(soga(name))return result('farmer','曽我地区の農業史に基づく地域規模の予想。資産階層は未判定。',sources.farm);
+    if(period==='showa' && name.startsWith('酒匂'))return result('mixed','1941年に酒匂工場が開設された記録がある。農業などとの混在が想定され、現代の町丁全体を農村と決められない。',sources.sakawa);
     if(rural(name))return result('farmer','旧村落・耕地を手がかりに農業を含む居住を予想。現代町丁内の山林・市街地は分離できていない。',sources.farm);
     if(area>1500000)return result('mixed','広い現代区域に山林・集落・耕地が混在し、時代別の中心生業を絞れない。',sources.boundary);
     return result('mixed','市全域を表示するための複合・判定困難区分。時代別の人口・生業比率は未照合。',sources.boundary);
