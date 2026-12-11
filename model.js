@@ -15,6 +15,7 @@ window.ODAWARA_MODEL = (() => {
     samurai: {label:'武家地の記録',color:'#416fc4'},
     villa: {label:'近代別邸の事例',color:'#ca76a0'},
     merchant: {label:'町場・商業',color:'#eb9851'},
+    'farmer-wealthy': {label:'上層農家の事例',color:'#cfad50'},
     farmer: {label:'農村・農業',color:'#76a973'},
     fisher: {label:'漁業・水産業',color:'#42a9bb'},
     mixed: {label:'複合・判定困難',color:'#8b9ca3'},
