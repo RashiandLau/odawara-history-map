@@ -8,13 +8,13 @@ window.ODAWARA_DATA = [
     source:'https://www.city.odawara.kanagawa.jp/field/lifelong/property/cultural/rekishishiryou/rekishibunkyu.html'
   },
   {
-    id:'samurai',name:'旧城下の武家地',area:'城の周辺',category:'samurai',status:'inferred',periods:['edo'],lat:35.257,lng:139.157,radius:370,year:'江戸時代〜幕末',
-    note:'城下には藩施設・武家屋敷があった。円は旧小路の史料を参照するための概略範囲。武士の石高別屋敷境界は照合できていない。',
+    id:'samurai',name:'旧城下の武家地',area:'城の周辺',category:'samurai',status:'inferred',periods:['edo'],lat:35.257,lng:139.157,year:'江戸時代〜幕末',
+    note:'城下には藩施設・武家屋敷があった。四角は旧小路の史料を参照するための概略位置。武士の石高別屋敷境界は照合できていない。',
     source:'https://www.city.odawara.kanagawa.jp/about/introduction/history/timei-copy.html'
   },
   {
-    id:'merchant-town',name:'旧東海道沿いの町人地',area:'本町付近',category:'merchant',status:'inferred',periods:['edo'],lat:35.2505,lng:139.162,radius:280,year:'江戸時代〜幕末',
-    note:'旧通り町・脇町の町人地。現在の本町全域の階層構成や円内の全戸の職業を示さない。',
+    id:'merchant-town',name:'旧東海道沿いの町人地',area:'本町付近',category:'merchant',status:'inferred',periods:['edo'],lat:35.2505,lng:139.162,year:'江戸時代〜幕末',
+    note:'旧通り町・脇町の町人地。現在の本町全域の階層構成や周辺全戸の職業を示さない。',
     source:'https://www.city.odawara.kanagawa.jp/about/introduction/history/timei.html'
   },
   {
@@ -73,13 +73,13 @@ window.ODAWARA_DATA = [
     source:'https://www.city.odawara.kanagawa.jp/field/lifelong/property/tourokubunkazai/kenzoubutsu/'
   },
   {
-    id:'soga',name:'曽我の梅栽培',area:'曽我周辺',category:'farmer',status:'inferred',periods:['meiji','taisho','showa'],lat:35.296,lng:139.18,radius:550,year:'近代の地域史・時代別比率不明',
+    id:'soga',name:'曽我の梅栽培',area:'曽我周辺',category:'farmer',status:'inferred',periods:['meiji','taisho','showa'],lat:35.296,lng:139.18,year:'近代の地域史・時代別比率不明',
     note:'市の歴史的風致資料に梅栽培が記される。各時代の世帯・土地所有階層の実測分布は未確認。',
     source:'https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html'
   },
   {
-    id:'hayakawa',name:'早川・旧千度小路の水産業',area:'早川周辺',category:'fisher',status:'inferred',periods:['meiji','taisho','showa'],lat:35.2385,lng:139.1455,radius:320,year:'近代の地域史・時代別比率不明',
-    note:'水産業の歴史的風致を示す参考範囲。早川には他の生業もあり、漁民だけの居住域ではない。',
+    id:'hayakawa',name:'早川・旧千度小路の水産業',area:'早川周辺',category:'fisher',status:'inferred',periods:['meiji','taisho','showa'],lat:35.2385,lng:139.1455,year:'近代の地域史・時代別比率不明',
+    note:'水産業の歴史的風致を示す参考地点。早川には他の生業もあり、漁民だけの居住域ではない。',
     source:'https://www.city.odawara.kanagawa.jp/field/c-planning/rekimachi/p08220.html'
   }
 ];
