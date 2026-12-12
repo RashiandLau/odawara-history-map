@@ -6,7 +6,7 @@
 
 - 市域を2020年の町丁・字境界196面で表示中。名称は136種類で重複する（飯田岡など）。`KEY_CODE` も複数の面で重複するため、固有の `R2KAxx_ID` と四時代を組み合わせ、[784行の監査表](coverage-matrix.csv)を作成した。同じ地名の面を同じ歴史的属性と自動判定しない。
 - 監査表の初期値は全行 `not_linked_to_this_polygon`。これは既存研究を否定する値ではなく、これまでの資料を各面・各時代へ個別に位置照合する工程が未了であるという意味。現代の町丁に根拠のない色を付けない。生成は `python research/build-coverage-matrix.py`。
-- [施設等335行の索引](facility-survey-index-2026-12-11.json)には重複と一覧のみの確認を含む。[家・土地関係の索引](family-land-tenure-2026-12-12.json)は21件。いずれも資料本文の全件読了ではない。市は[遺跡282か所](https://www.city.odawara.kanagawa.jp/field/lifelong/property/maizoubunkazai/maibuntoriatsukai.html)と案内するが、全件の名称・範囲は未取得。2023年の指定文化財CSVと2025年の指定件数の差分も未照合。
+- [施設等335行の索引](facility-survey-index-2026-12-11.json)には重複と一覧のみの確認を含む。[家・土地関係の索引](family-land-tenure-2026-12-12.json)は24件。いずれも資料本文の全件読了ではない。市は[遺跡282か所](https://www.city.odawara.kanagawa.jp/field/lifelong/property/maizoubunkazai/maibuntoriatsukai.html)と案内するが、全件の名称・範囲は未取得。2023年の指定文化財CSVと2025年の指定件数の差分も未照合。
 
 ## 網羅する問い
 
