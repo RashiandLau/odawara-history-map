@@ -30,7 +30,7 @@
   const periods = {edo:'江戸末期',meiji:'明治',taisho:'大正',showa:'昭和初期'};
   const labels = {confirmed:'史料で事例を確認・位置は概略',inferred:'地域史で確認・地点は推定'};
   let period = 'edo', mode = 'evidence';
-  let map, tiles, baseTiles, fallbackTiles, cityLayer, townLayer, features = [], townError = false, photoFallback = false;
+  let map, tiles, baseTiles, fallbackTiles, cityLayer, cityGeometry, townLayer, features = [], townError = false, photoFallback = false;
   let refreshTimer, mapResizeObserver;
   const status = message => { $('status').textContent = message; };
   // Mobile Safari can change the map's CSS viewport after Leaflet measures it.
@@ -257,7 +257,7 @@
       const topology=await response.json();
       const towns=topologyFeatures(topology,'town'), city=topologyFeatures(topology,'city');
       if(towns.length<100||city.length!==1)throw Error('city or town geometry missing');
-      features=towns;townError=false;
+      features=towns;cityGeometry=city[0].geometry;townError=false;
       if(townLayer)townLayer.remove();if(cityLayer)cityLayer.remove();
       cityLayer=L.geoJSON({type:'FeatureCollection',features:city},{style:{color:'#f4f7ef',weight:2.3,opacity:.85,fillColor:model.categories.unknown.color,fillOpacity:.04},interactive:false}).addTo(map);
       townLayer=L.geoJSON({type:'FeatureCollection',features:towns},{style,onEachFeature:(feature,shape)=>{
@@ -265,6 +265,11 @@
         shape.bindTooltip(`${feature.properties.S_NAME||'名称未収録'}｜${mode==='evidence'?'史料':'予想'}`);
         shape.on('click',event=>{L.DomEvent.stopPropagation(event.originalEvent);zoneDetail(feature);});
       }}).addTo(map);
+      tiles?.getContainer()?.querySelectorAll('img[data-photo-tile-x]').forEach(tile=>{
+        const coords={z:+tile.dataset.photoTileZ,x:+tile.dataset.photoTileX,y:+tile.dataset.photoTileY};
+        if(tile.complete && tile.naturalWidth)clipPhotoToCoast(tile,coords);
+        else tile.addEventListener('load',()=>clipPhotoToCoast(tile,coords),{once:true});
+      });
       renderMap();
       scheduleMapRefresh();
     }catch(error){townError=true;status(`市域境界を読めません：${error.message}。再読み込みしてください。`);}
@@ -273,7 +278,7 @@
   // Make only those pixels transparent, so the wider-area photograph beneath
   // shows through without hiding an entire tile of valid land imagery.
   function clearPhotoNoData(tile){
-    if(tile.dataset.photoProcessed)return;
+    if(tile.dataset.photoProcessed)return false;
     tile.dataset.photoProcessed='true';
     try{
       const canvas=document.createElement('canvas');
@@ -286,7 +291,7 @@
       for(let i=0;i<pixels.length;i+=32){
         if(Math.max(pixels[i],pixels[i+1],pixels[i+2])<20)dark++;
       }
-      if(dark<Math.ceil(pixels.length/32*.025))return;
+      if(dark<Math.ceil(pixels.length/32*.025))return false;
       for(let i=0;i<pixels.length;i+=4){
         const brightest=Math.max(pixels[i],pixels[i+1],pixels[i+2]);
         if(brightest<20)pixels[i+3]=0;
@@ -295,10 +300,58 @@
       context.putImageData(image,0,0);
       tile.src=canvas.toDataURL('image/png');
       photoFallback=true;updateMapCaution();
+      return true;
     }catch(error){
       // An image host without CORS cannot be inspected; the photo still loads.
       console.warn('写真の欠損ピクセルを処理できませんでした',error);
+      return false;
     }
+  }
+  // The detailed photographs end in sea areas with square-edged no-data tiles.
+  // Blend them into the continuous wide-area photograph at the modern coastline.
+  function clipPhotoToCoast(tile,coords){
+    if(!cityGeometry || coords.z<14 || tile.dataset.coastProcessed)return;
+    const ring=(cityGeometry.type==='MultiPolygon'?cityGeometry.coordinates[0]:cityGeometry.coordinates)[0];
+    const west=map.unproject(L.point(coords.x*256,coords.y*256),coords.z).lng;
+    const east=map.unproject(L.point((coords.x+1)*256,coords.y*256),coords.z).lng;
+    const segments=[];
+    for(let i=1;i<ring.length;i++){
+      const a=ring[i-1],b=ring[i];
+      if(Math.min(a[0],b[0])<=east && Math.max(a[0],b[0])>=west)segments.push([a,b]);
+    }
+    if(!segments.length){tile.dataset.coastProcessed='true';return;}
+    const edge=new Float32Array(256);
+    let coastal=false, entirelySea=true;
+    for(let x=0;x<256;x++){
+      const lng=map.unproject(L.point((coords.x*256)+x+.5,coords.y*256),coords.z).lng;
+      let south=Infinity;
+      for(const [a,b] of segments){
+        if((a[0]<=lng && b[0]>lng)||(b[0]<=lng && a[0]>lng)){
+          south=Math.min(south,a[1]+(lng-a[0])*(b[1]-a[1])/(b[0]-a[0]));
+        }
+      }
+      edge[x]=Number.isFinite(south)?map.project([south,lng],coords.z).y-coords.y*256:Infinity;
+      if(edge[x]<256)coastal=true;
+      if(edge[x]>0)entirelySea=false;
+    }
+    if(!coastal){tile.dataset.coastProcessed='true';return;}
+    if(entirelySea){tile.classList.add('photo-tile-missing');tile.dataset.coastProcessed='true';photoFallback=true;updateMapCaution();return;}
+    try{
+      const canvas=document.createElement('canvas');canvas.width=256;canvas.height=256;
+      const context=canvas.getContext('2d',{willReadFrequently:true});
+      context.drawImage(tile,0,0,256,256);
+      const image=context.getImageData(0,0,256,256),pixels=image.data;
+      for(let x=0;x<256;x++){
+        for(let y=Math.max(0,Math.floor(edge[x]-2));y<256;y++){
+          const index=(y*256+x)*4;
+          pixels[index+3]=Math.round(pixels[index+3]*Math.max(0,Math.min(1,(edge[x]-y)/2)));
+        }
+      }
+      context.putImageData(image,0,0);
+      tile.src=canvas.toDataURL('image/png');
+      tile.dataset.coastProcessed='true';
+      photoFallback=true;updateMapCaution();
+    }catch(error){console.warn('海岸部の写真を処理できませんでした',error);}
   }
   function setTiles(){
     if(tiles)map.removeLayer(tiles);
@@ -315,7 +368,14 @@
     fallbackTiles=photo?L.tileLayer(aerial,{...options,maxNativeZoom:13}).addTo(map):null;
     tiles=L.tileLayer(photo?aerial:standard,photo?{...options,crossOrigin:true}:options).addTo(map);
     if(baseTiles)baseTiles.bringToBack();
-    if(photo)tiles.on('tileload',event=>clearPhotoNoData(event.tile));
+    if(photo)tiles.on('tileload',event=>{
+      const tile=event.tile;
+      tile.dataset.photoTileZ=event.coords.z;
+      tile.dataset.photoTileX=event.coords.x;
+      tile.dataset.photoTileY=event.coords.y;
+      if(clearPhotoNoData(tile))tile.addEventListener('load',()=>clipPhotoToCoast(tile,event.coords),{once:true});
+      else clipPhotoToCoast(tile,event.coords);
+    });
     tiles.on('tileerror',event=>{
       if(photo){
         event.tile.classList.add('photo-tile-missing');
