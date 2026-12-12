@@ -1,5 +1,7 @@
 # 小田原の時代別・居住と生業地図
 
+[小田原市全域・四時代の調査計画](research/complete-survey-plan.md)と[196面×4時代の監査表](research/coverage-matrix.csv)に、史料の読了状況、家と土地の関係、旧村との位置照合、未調査の扱いを記録します。監査表は初期値であり、全件の史料を読了したという意味ではありません。
+
 家別・地主小作関係の調査は [research/family-land-tenure.md](research/family-land-tenure.md) と [データ索引](research/family-land-tenure-2026-12-12.json) に記録しています。地図の下から家名・地域・時代で検索できます。
 
 [公開サイト](https://rashiandlau.github.io/odawara-history-map/)では、江戸末期・明治・大正・昭和初期を選び、「史料に基づく表示」と「時代別の予想居住分布」を切り替えられます。iPhone Safariのピンチ、ドラッグ、国土地理院の航空写真・標準地図切替に対応します。
