@@ -11,6 +11,9 @@
     village_relation:'村・組合の関係（家別未確定）',
     household_architecture:'農家建築の事例（土地関係未確定）',
     source_lead:'家別資料の手がかり・原文未抽出',
+    regional_statistics:'郡統計・個別家は未判定',
+    urban_tenancy:'借地借家・新聞見出しのみ',
+    fishery_rights:'漁業権・新聞見出しのみ',
     unverified:'家の同定から未確認'
   };
   const catalogLabels = {
@@ -146,7 +149,7 @@
     const selected=$('tenure-period').value, query=$('tenure-search').value.trim().toLocaleLowerCase('ja-JP');
     const filtered=tenureRecords.filter(item=>(selected==='all'||(selected==='older'?!item.periods.length:item.periods.includes(selected))) &&
       [item.area,item.subject,item.years,item.relation,item.claim,item.limitation].join(' ').toLocaleLowerCase('ja-JP').includes(query));
-    $('tenure-count').textContent=`${filtered.length}件を表示。家と小作の明記、地域の組合、未確認の資料を区別しています。`;
+    $('tenure-count').textContent=`${filtered.length}件を表示。家別、郡統計、組合、新聞見出し、未確認資料を区別しています。`;
     $('tenure-list').replaceChildren(...filtered.map(tenureCard));
     if(!filtered.length)$('tenure-list').textContent='該当する記録はありません。';
     const others=otherFamilyRecords.filter(item=>[item.area,item.name,item.relation].join(' ').toLocaleLowerCase('ja-JP').includes(query));
@@ -162,7 +165,7 @@
   }
   async function loadTenure(){
     try{
-      const response=await fetch('research/family-land-tenure-2026-12-12.json');
+      const response=await fetch('research/family-land-tenure-2026-12-12.json?v=2');
       if(!response.ok)throw Error(`HTTP ${response.status}`);
       const json=await response.json();
       tenureRecords=Array.isArray(json.records)?json.records:[];

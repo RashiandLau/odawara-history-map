@@ -10,7 +10,7 @@
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
   <script defer src="model.js?v=3"></script>
-  <script defer src="app.js?v=20"></script>
+  <script defer src="app.js?v=21"></script>
 </head>
 <body>
   <header>
@@ -70,10 +70,10 @@
       <input id="search" type="search" placeholder="例：板橋、商家、鴨宮" autocomplete="off">
       <div id="list"></div>
     </section>
-    <section class="tenure" aria-label="家別の土地関係と地主小作の調査">
+    <section class="tenure" aria-label="家別と土地・借地借家・漁業権の調査">
       <details id="tenure" open>
-        <summary>家別・地主と小作の調査 <span id="tenure-total">読み込み中…</span></summary>
-        <p>土地の名義、実際の耕作者、小作契約、名主の役職を分けて記録します。1641年の事例は幕末の家に引き継がず、組合の記録は地区の全戸の身分を示しません。現在の地図の境界や個人宅の位置には転用していません。</p>
+        <summary>家と土地・借地・漁業権の調査 <span id="tenure-total">読み込み中…</span></summary>
+        <p>所有、耕作、賃借、営業上の権利を分けて記録します。郡統計は個々の村や家を示さず、新聞見出しの原紙本文も未読です。現在の地図の境界や個人宅の位置には転用していません。</p>
         <div class="tenure-controls">
           <label for="tenure-period">年代</label>
           <select id="tenure-period">
