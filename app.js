@@ -13,6 +13,7 @@
     source_lead:'家別資料の手がかり・原文未抽出',
     regional_statistics:'郡統計・個別家は未判定',
     urban_tenancy:'借地借家・新聞見出しのみ',
+    urban_land_transition:'城下の土地制度・筆別未照合',
     fishery_rights:'漁業権・新聞見出しのみ',
     unverified:'家の同定から未確認'
   };
@@ -165,7 +166,7 @@
   }
   async function loadTenure(){
     try{
-      const response=await fetch('research/family-land-tenure-2026-12-12.json?v=2');
+      const response=await fetch('research/family-land-tenure-2026-12-12.json?v=3');
       if(!response.ok)throw Error(`HTTP ${response.status}`);
       const json=await response.json();
       tenureRecords=Array.isArray(json.records)?json.records:[];
