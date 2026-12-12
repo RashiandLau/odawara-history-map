@@ -30,7 +30,7 @@
   const periods = {edo:'江戸末期',meiji:'明治',taisho:'大正',showa:'昭和初期'};
   const labels = {confirmed:'史料で事例を確認・位置は概略',inferred:'地域史で確認・地点は推定'};
   let period = 'edo', mode = 'evidence';
-  let map, tiles, baseTiles, cityLayer, townLayer, features = [], townError = false, photoFallback = false;
+  let map, tiles, baseTiles, cityLayer, cityGeometry, townLayer, features = [], townError = false, photoFallback = false;
   let refreshTimer, mapResizeObserver;
   const status = message => { $('status').textContent = message; };
   // Mobile Safari can change the map's CSS viewport after Leaflet measures it.
@@ -257,7 +257,7 @@
       const topology=await response.json();
       const towns=topologyFeatures(topology,'town'), city=topologyFeatures(topology,'city');
       if(towns.length<100||city.length!==1)throw Error('city or town geometry missing');
-      features=towns;townError=false;
+      features=towns;cityGeometry=city[0].geometry;townError=false;
       if(townLayer)townLayer.remove();if(cityLayer)cityLayer.remove();
       cityLayer=L.geoJSON({type:'FeatureCollection',features:city},{style:{color:'#f4f7ef',weight:2.3,opacity:.85,fillColor:model.categories.unknown.color,fillOpacity:.04},interactive:false}).addTo(map);
       townLayer=L.geoJSON({type:'FeatureCollection',features:towns},{style,onEachFeature:(feature,shape)=>{
@@ -265,9 +265,33 @@
         shape.bindTooltip(`${feature.properties.S_NAME||'名称未収録'}｜${mode==='evidence'?'史料':'予想'}`);
         shape.on('click',event=>{L.DomEvent.stopPropagation(event.originalEvent);zoneDetail(feature);});
       }}).addTo(map);
+      // Photo tiles outside the southern coastline can contain opaque black
+      // no-data pixels even when the JPEG request succeeds.
+      tiles?.getContainer()?.querySelectorAll('img[src*="/seamlessphoto/"]').forEach(tile=>{
+        const match=tile.src.match(/\/seamlessphoto\/(\d+)\/(\d+)\/(\d+)\.jpg/);
+        if(match)maskSeawardPhoto(tile,{z:+match[1],x:+match[2],y:+match[3]});
+      });
       renderMap();
       scheduleMapRefresh();
     }catch(error){townError=true;status(`市域境界を読めません：${error.message}。再読み込みしてください。`);}
+  }
+  function maskSeawardPhoto(tile,coords){
+    if(!cityGeometry)return;
+    const center=map.unproject(L.point((coords.x+.5)*256,(coords.y+.5)*256),coords.z);
+    let south=Infinity;
+    const polygons=cityGeometry.type==='MultiPolygon'?cityGeometry.coordinates:[cityGeometry.coordinates];
+    for(const polygon of polygons){
+      const ring=polygon[0];
+      for(let i=1;i<ring.length;i++){
+        const a=ring[i-1],b=ring[i];
+        if((a[0]<=center.lng && b[0]>center.lng)||(b[0]<=center.lng && a[0]>center.lng)){
+          south=Math.min(south,a[1]+(center.lng-a[0])*(b[1]-a[1])/(b[0]-a[0]));
+        }
+      }
+    }
+    if(Number.isFinite(south) && center.lat<south-.0005){
+      tile.classList.add('photo-tile-missing');photoFallback=true;updateMapCaution();
+    }
   }
   function setTiles(){
     if(tiles)map.removeLayer(tiles);
@@ -282,6 +306,7 @@
     baseTiles=photo?L.tileLayer(standard,options).addTo(map):null;
     tiles=L.tileLayer(photo?aerial:standard,options).addTo(map);
     if(baseTiles)baseTiles.bringToBack();
+    if(photo)tiles.on('tileload',event=>maskSeawardPhoto(event.tile,event.coords));
     tiles.on('tileerror',event=>{
       if(photo){
         event.tile.classList.add('photo-tile-missing');
